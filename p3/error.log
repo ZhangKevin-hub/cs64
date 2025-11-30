@@ -1,0 +1,1145 @@
+[15-Nov-2025 10:07:59 America/Los_Angeles] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'cs6400_fa25_team65.user' doesn't exist in C:\Program Files\Ampps\www\gtonline\login.php:27
+Stack trace:
+#0 C:\Program Files\Ampps\www\gtonline\login.php(27): mysqli_query()
+#1 {main}
+  thrown in C:\Program Files\Ampps\www\gtonline\login.php on line 27
+[15-Nov-2025 10:08:02 America/Los_Angeles] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'cs6400_fa25_team65.user' doesn't exist in C:\Program Files\Ampps\www\gtonline\login.php:27
+Stack trace:
+#0 C:\Program Files\Ampps\www\gtonline\login.php(27): mysqli_query()
+#1 {main}
+  thrown in C:\Program Files\Ampps\www\gtonline\login.php on line 27
+[15-Nov-2025 10:08:05 America/Los_Angeles] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'cs6400_fa25_team65.user' doesn't exist in C:\Program Files\Ampps\www\gtonline\login.php:27
+Stack trace:
+#0 C:\Program Files\Ampps\www\gtonline\login.php(27): mysqli_query()
+#1 {main}
+  thrown in C:\Program Files\Ampps\www\gtonline\login.php on line 27
+[15-Nov-2025 10:08:21 America/Los_Angeles] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'cs6400_fa25_team65.user' doesn't exist in C:\Program Files\Ampps\www\gtonline\login.php:27
+Stack trace:
+#0 C:\Program Files\Ampps\www\gtonline\login.php(27): mysqli_query()
+#1 {main}
+  thrown in C:\Program Files\Ampps\www\gtonline\login.php on line 27
+[15-Nov-2025 10:08:37 America/Los_Angeles] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'cs6400_fa25_team65.user' doesn't exist in C:\Program Files\Ampps\www\gtonline\login.php:27
+Stack trace:
+#0 C:\Program Files\Ampps\www\gtonline\login.php(27): mysqli_query()
+#1 {main}
+  thrown in C:\Program Files\Ampps\www\gtonline\login.php on line 27
+[15-Nov-2025 10:08:49 America/Los_Angeles] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'cs6400_fa25_team65.user' doesn't exist in C:\Program Files\Ampps\www\gtonline\login.php:27
+Stack trace:
+#0 C:\Program Files\Ampps\www\gtonline\login.php(27): mysqli_query()
+#1 {main}
+  thrown in C:\Program Files\Ampps\www\gtonline\login.php on line 27
+[15-Nov-2025 10:09:02 America/Los_Angeles] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'cs6400_fa25_team65.user' doesn't exist in C:\Program Files\Ampps\www\gtonline\login.php:27
+Stack trace:
+#0 C:\Program Files\Ampps\www\gtonline\login.php(27): mysqli_query()
+#1 {main}
+  thrown in C:\Program Files\Ampps\www\gtonline\login.php on line 27
+[15-Nov-2025 10:09:51 America/Los_Angeles] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'cs6400_fa25_team65.user' doesn't exist in C:\Program Files\Ampps\www\gtonline\login.php:27
+Stack trace:
+#0 C:\Program Files\Ampps\www\gtonline\login.php(27): mysqli_query()
+#1 {main}
+  thrown in C:\Program Files\Ampps\www\gtonline\login.php on line 27
+[15-Nov-2025 10:11:04 America/Los_Angeles] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'cs6400_fa25_team65.user' doesn't exist in C:\Program Files\Ampps\www\gtonline\login.php:27
+Stack trace:
+#0 C:\Program Files\Ampps\www\gtonline\login.php(27): mysqli_query()
+#1 {main}
+  thrown in C:\Program Files\Ampps\www\gtonline\login.php on line 27
+[15-Nov-2025 10:11:27 America/Los_Angeles] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'cs6400_fa25_team65.user' doesn't exist in C:\Program Files\Ampps\www\gtonline\login.php:27
+Stack trace:
+#0 C:\Program Files\Ampps\www\gtonline\login.php(27): mysqli_query()
+#1 {main}
+  thrown in C:\Program Files\Ampps\www\gtonline\login.php on line 27
+[15-Nov-2025 10:12:31 America/Los_Angeles] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'cs6400_fa25_team65.user' doesn't exist in C:\Program Files\Ampps\www\gtonline\view_updates.php:16
+Stack trace:
+#0 C:\Program Files\Ampps\www\gtonline\view_updates.php(16): mysqli_query()
+#1 {main}
+  thrown in C:\Program Files\Ampps\www\gtonline\view_updates.php on line 16
+[15-Nov-2025 10:12:33 America/Los_Angeles] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'cs6400_fa25_team65.user' doesn't exist in C:\Program Files\Ampps\www\gtonline\view_updates.php:16
+Stack trace:
+#0 C:\Program Files\Ampps\www\gtonline\view_updates.php(16): mysqli_query()
+#1 {main}
+  thrown in C:\Program Files\Ampps\www\gtonline\view_updates.php on line 16
+[15-Nov-2025 10:12:35 America/Los_Angeles] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'cs6400_fa25_team65.user' doesn't exist in C:\Program Files\Ampps\www\gtonline\view_updates.php:16
+Stack trace:
+#0 C:\Program Files\Ampps\www\gtonline\view_updates.php(16): mysqli_query()
+#1 {main}
+  thrown in C:\Program Files\Ampps\www\gtonline\view_updates.php on line 16
+[15-Nov-2025 10:13:15 America/Los_Angeles] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'cs6400_fa25_team65.user' doesn't exist in C:\Program Files\Ampps\www\gtonline\view_updates.php:16
+Stack trace:
+#0 C:\Program Files\Ampps\www\gtonline\view_updates.php(16): mysqli_query()
+#1 {main}
+  thrown in C:\Program Files\Ampps\www\gtonline\view_updates.php on line 16
+[15-Nov-2025 10:14:46 America/Los_Angeles] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'cs6400_fa25_team65.user' doesn't exist in C:\Program Files\Ampps\www\gtonline\view_updates.php:16
+Stack trace:
+#0 C:\Program Files\Ampps\www\gtonline\view_updates.php(16): mysqli_query()
+#1 {main}
+  thrown in C:\Program Files\Ampps\www\gtonline\view_updates.php on line 16
+[15-Nov-2025 14:23:49 America/Los_Angeles] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'cs6400_fa25_team65.user' doesn't exist in C:\Program Files\Ampps\www\gtonline\view_holidays.php:14
+Stack trace:
+#0 C:\Program Files\Ampps\www\gtonline\view_holidays.php(14): mysqli_query()
+#1 {main}
+  thrown in C:\Program Files\Ampps\www\gtonline\view_holidays.php on line 14
+[15-Nov-2025 14:23:54 America/Los_Angeles] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'cs6400_fa25_team65.user' doesn't exist in C:\Program Files\Ampps\www\gtonline\view_holidays.php:14
+Stack trace:
+#0 C:\Program Files\Ampps\www\gtonline\view_holidays.php(14): mysqli_query()
+#1 {main}
+  thrown in C:\Program Files\Ampps\www\gtonline\view_holidays.php on line 14
+[15-Nov-2025 14:25:39 America/Los_Angeles] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'cs6400_fa25_team65.user' doesn't exist in C:\Program Files\Ampps\www\gtonline\view_holidays.php:14
+Stack trace:
+#0 C:\Program Files\Ampps\www\gtonline\view_holidays.php(14): mysqli_query()
+#1 {main}
+  thrown in C:\Program Files\Ampps\www\gtonline\view_holidays.php on line 14
+[15-Nov-2025 14:25:46 America/Los_Angeles] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'cs6400_fa25_team65.user' doesn't exist in C:\Program Files\Ampps\www\gtonline\view_holidays.php:14
+Stack trace:
+#0 C:\Program Files\Ampps\www\gtonline\view_holidays.php(14): mysqli_query()
+#1 {main}
+  thrown in C:\Program Files\Ampps\www\gtonline\view_holidays.php on line 14
+[15-Nov-2025 14:29:13 America/Los_Angeles] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'cs6400_fa25_team65.user' doesn't exist in C:\Program Files\Ampps\www\gtonline\view_holidays.php:14
+Stack trace:
+#0 C:\Program Files\Ampps\www\gtonline\view_holidays.php(14): mysqli_query()
+#1 {main}
+  thrown in C:\Program Files\Ampps\www\gtonline\view_holidays.php on line 14
+[15-Nov-2025 14:31:45 America/Los_Angeles] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'cs6400_fa25_team65.user' doesn't exist in C:\Program Files\Ampps\www\gtonline\view_holidays.php:14
+Stack trace:
+#0 C:\Program Files\Ampps\www\gtonline\view_holidays.php(14): mysqli_query()
+#1 {main}
+  thrown in C:\Program Files\Ampps\www\gtonline\view_holidays.php on line 14
+[15-Nov-2025 14:31:46 America/Los_Angeles] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'cs6400_fa25_team65.user' doesn't exist in C:\Program Files\Ampps\www\gtonline\view_holidays.php:14
+Stack trace:
+#0 C:\Program Files\Ampps\www\gtonline\view_holidays.php(14): mysqli_query()
+#1 {main}
+  thrown in C:\Program Files\Ampps\www\gtonline\view_holidays.php on line 14
+[15-Nov-2025 14:31:46 America/Los_Angeles] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'cs6400_fa25_team65.user' doesn't exist in C:\Program Files\Ampps\www\gtonline\view_holidays.php:14
+Stack trace:
+#0 C:\Program Files\Ampps\www\gtonline\view_holidays.php(14): mysqli_query()
+#1 {main}
+  thrown in C:\Program Files\Ampps\www\gtonline\view_holidays.php on line 14
+[15-Nov-2025 14:35:26 America/Los_Angeles] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'cs6400_fa25_team65.user' doesn't exist in C:\Program Files\Ampps\www\gtonline\view_holidays.php:14
+Stack trace:
+#0 C:\Program Files\Ampps\www\gtonline\view_holidays.php(14): mysqli_query()
+#1 {main}
+  thrown in C:\Program Files\Ampps\www\gtonline\view_holidays.php on line 14
+[15-Nov-2025 14:39:17 America/Los_Angeles] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'cs6400_fa25_team65.user' doesn't exist in C:\Program Files\Ampps\www\gtonline\view_holidays.php:15
+Stack trace:
+#0 C:\Program Files\Ampps\www\gtonline\view_holidays.php(15): mysqli_query()
+#1 {main}
+  thrown in C:\Program Files\Ampps\www\gtonline\view_holidays.php on line 15
+[15-Nov-2025 14:39:20 America/Los_Angeles] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'cs6400_fa25_team65.user' doesn't exist in C:\Program Files\Ampps\www\gtonline\view_holidays.php:15
+Stack trace:
+#0 C:\Program Files\Ampps\www\gtonline\view_holidays.php(15): mysqli_query()
+#1 {main}
+  thrown in C:\Program Files\Ampps\www\gtonline\view_holidays.php on line 15
+[15-Nov-2025 14:46:44 America/Los_Angeles] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'cs6400_fa25_team65.user' doesn't exist in C:\Program Files\Ampps\www\gtonline\view_holidays.php:15
+Stack trace:
+#0 C:\Program Files\Ampps\www\gtonline\view_holidays.php(15): mysqli_query()
+#1 {main}
+  thrown in C:\Program Files\Ampps\www\gtonline\view_holidays.php on line 15
+[15-Nov-2025 14:51:05 America/Los_Angeles] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'cs6400_fa25_team65.user' doesn't exist in C:\Program Files\Ampps\www\gtonline\view_holidays.php:15
+Stack trace:
+#0 C:\Program Files\Ampps\www\gtonline\view_holidays.php(15): mysqli_query()
+#1 {main}
+  thrown in C:\Program Files\Ampps\www\gtonline\view_holidays.php on line 15
+[15-Nov-2025 14:51:11 America/Los_Angeles] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'cs6400_fa25_team65.user' doesn't exist in C:\Program Files\Ampps\www\gtonline\view_holidays.php:15
+Stack trace:
+#0 C:\Program Files\Ampps\www\gtonline\view_holidays.php(15): mysqli_query()
+#1 {main}
+  thrown in C:\Program Files\Ampps\www\gtonline\view_holidays.php on line 15
+[15-Nov-2025 14:56:06 America/Los_Angeles] PHP Warning:  Undefined variable $user_name in C:\Program Files\Ampps\www\gtonline\view_holidays.php on line 48
+[15-Nov-2025 14:56:06 America/Los_Angeles] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'cs6400_fa25_team65.friendship' doesn't exist in C:\Program Files\Ampps\www\gtonline\view_holidays.php:136
+Stack trace:
+#0 C:\Program Files\Ampps\www\gtonline\view_holidays.php(136): mysqli_query()
+#1 {main}
+  thrown in C:\Program Files\Ampps\www\gtonline\view_holidays.php on line 136
+[15-Nov-2025 14:56:08 America/Los_Angeles] PHP Warning:  Undefined variable $user_name in C:\Program Files\Ampps\www\gtonline\view_holidays.php on line 48
+[15-Nov-2025 14:56:08 America/Los_Angeles] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'cs6400_fa25_team65.friendship' doesn't exist in C:\Program Files\Ampps\www\gtonline\view_holidays.php:136
+Stack trace:
+#0 C:\Program Files\Ampps\www\gtonline\view_holidays.php(136): mysqli_query()
+#1 {main}
+  thrown in C:\Program Files\Ampps\www\gtonline\view_holidays.php on line 136
+[15-Nov-2025 14:56:11 America/Los_Angeles] PHP Warning:  Undefined variable $user_name in C:\Program Files\Ampps\www\gtonline\view_holidays.php on line 48
+[15-Nov-2025 14:56:11 America/Los_Angeles] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'cs6400_fa25_team65.friendship' doesn't exist in C:\Program Files\Ampps\www\gtonline\view_holidays.php:136
+Stack trace:
+#0 C:\Program Files\Ampps\www\gtonline\view_holidays.php(136): mysqli_query()
+#1 {main}
+  thrown in C:\Program Files\Ampps\www\gtonline\view_holidays.php on line 136
+[15-Nov-2025 14:56:14 America/Los_Angeles] PHP Warning:  Undefined variable $user_name in C:\Program Files\Ampps\www\gtonline\view_holidays.php on line 48
+[15-Nov-2025 14:56:14 America/Los_Angeles] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'cs6400_fa25_team65.friendship' doesn't exist in C:\Program Files\Ampps\www\gtonline\view_holidays.php:136
+Stack trace:
+#0 C:\Program Files\Ampps\www\gtonline\view_holidays.php(136): mysqli_query()
+#1 {main}
+  thrown in C:\Program Files\Ampps\www\gtonline\view_holidays.php on line 136
+[15-Nov-2025 15:43:51 America/Los_Angeles] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'cs6400_fa25_team65.user' doesn't exist in C:\Program Files\Ampps\www\gtonline\view_friends.php:16
+Stack trace:
+#0 C:\Program Files\Ampps\www\gtonline\view_friends.php(16): mysqli_query()
+#1 {main}
+  thrown in C:\Program Files\Ampps\www\gtonline\view_friends.php on line 16
+[15-Nov-2025 15:43:53 America/Los_Angeles] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'cs6400_fa25_team65.user' doesn't exist in C:\Program Files\Ampps\www\gtonline\view_updates.php:16
+Stack trace:
+#0 C:\Program Files\Ampps\www\gtonline\view_updates.php(16): mysqli_query()
+#1 {main}
+  thrown in C:\Program Files\Ampps\www\gtonline\view_updates.php on line 16
+[15-Nov-2025 15:43:58 America/Los_Angeles] PHP Warning:  Undefined variable $user_name in C:\Program Files\Ampps\www\gtonline\view_holidays.php on line 48
+[15-Nov-2025 15:43:58 America/Los_Angeles] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'cs6400_fa25_team65.friendship' doesn't exist in C:\Program Files\Ampps\www\gtonline\view_holidays.php:136
+Stack trace:
+#0 C:\Program Files\Ampps\www\gtonline\view_holidays.php(136): mysqli_query()
+#1 {main}
+  thrown in C:\Program Files\Ampps\www\gtonline\view_holidays.php on line 136
+[15-Nov-2025 15:46:23 America/Los_Angeles] PHP Warning:  Undefined variable $user_name in C:\Program Files\Ampps\www\gtonline\view_holidays.php on line 48
+[15-Nov-2025 15:46:23 America/Los_Angeles] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'cs6400_fa25_team65.friendship' doesn't exist in C:\Program Files\Ampps\www\gtonline\view_holidays.php:136
+Stack trace:
+#0 C:\Program Files\Ampps\www\gtonline\view_holidays.php(136): mysqli_query()
+#1 {main}
+  thrown in C:\Program Files\Ampps\www\gtonline\view_holidays.php on line 136
+[15-Nov-2025 15:46:30 America/Los_Angeles] PHP Warning:  Undefined variable $user_name in C:\Program Files\Ampps\www\gtonline\view_holidays.php on line 48
+[15-Nov-2025 15:46:30 America/Los_Angeles] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'cs6400_fa25_team65.friendship' doesn't exist in C:\Program Files\Ampps\www\gtonline\view_holidays.php:136
+Stack trace:
+#0 C:\Program Files\Ampps\www\gtonline\view_holidays.php(136): mysqli_query()
+#1 {main}
+  thrown in C:\Program Files\Ampps\www\gtonline\view_holidays.php on line 136
+[15-Nov-2025 15:47:47 America/Los_Angeles] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'cs6400_fa25_team65.user' doesn't exist in C:\Program Files\Ampps\www\gtonline\view_profile.php:17
+Stack trace:
+#0 C:\Program Files\Ampps\www\gtonline\view_profile.php(17): mysqli_query()
+#1 {main}
+  thrown in C:\Program Files\Ampps\www\gtonline\view_profile.php on line 17
+[15-Nov-2025 15:49:12 America/Los_Angeles] PHP Warning:  Undefined variable $user_name in C:\Program Files\Ampps\www\gtonline\view_holidays.php on line 48
+[15-Nov-2025 15:49:12 America/Los_Angeles] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'cs6400_fa25_team65.friendship' doesn't exist in C:\Program Files\Ampps\www\gtonline\view_holidays.php:136
+Stack trace:
+#0 C:\Program Files\Ampps\www\gtonline\view_holidays.php(136): mysqli_query()
+#1 {main}
+  thrown in C:\Program Files\Ampps\www\gtonline\view_holidays.php on line 136
+[15-Nov-2025 15:49:36 America/Los_Angeles] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'cs6400_fa25_team65.user' doesn't exist in C:\Program Files\Ampps\www\gtonline\view_updates.php:16
+Stack trace:
+#0 C:\Program Files\Ampps\www\gtonline\view_updates.php(16): mysqli_query()
+#1 {main}
+  thrown in C:\Program Files\Ampps\www\gtonline\view_updates.php on line 16
+[15-Nov-2025 15:49:39 America/Los_Angeles] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'cs6400_fa25_team65.user' doesn't exist in C:\Program Files\Ampps\www\gtonline\view_updates.php:16
+Stack trace:
+#0 C:\Program Files\Ampps\www\gtonline\view_updates.php(16): mysqli_query()
+#1 {main}
+  thrown in C:\Program Files\Ampps\www\gtonline\view_updates.php on line 16
+[15-Nov-2025 15:49:43 America/Los_Angeles] PHP Warning:  Undefined variable $user_name in C:\Program Files\Ampps\www\gtonline\view_holidays.php on line 48
+[15-Nov-2025 15:49:43 America/Los_Angeles] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'cs6400_fa25_team65.friendship' doesn't exist in C:\Program Files\Ampps\www\gtonline\view_holidays.php:136
+Stack trace:
+#0 C:\Program Files\Ampps\www\gtonline\view_holidays.php(136): mysqli_query()
+#1 {main}
+  thrown in C:\Program Files\Ampps\www\gtonline\view_holidays.php on line 136
+[15-Nov-2025 15:49:51 America/Los_Angeles] PHP Warning:  Undefined variable $user_name in C:\Program Files\Ampps\www\gtonline\view_holidays.php on line 48
+[15-Nov-2025 15:49:51 America/Los_Angeles] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'cs6400_fa25_team65.friendship' doesn't exist in C:\Program Files\Ampps\www\gtonline\view_holidays.php:136
+Stack trace:
+#0 C:\Program Files\Ampps\www\gtonline\view_holidays.php(136): mysqli_query()
+#1 {main}
+  thrown in C:\Program Files\Ampps\www\gtonline\view_holidays.php on line 136
+[15-Nov-2025 15:49:55 America/Los_Angeles] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'cs6400_fa25_team65.user' doesn't exist in C:\Program Files\Ampps\www\gtonline\edit_profile.php:16
+Stack trace:
+#0 C:\Program Files\Ampps\www\gtonline\edit_profile.php(16): mysqli_query()
+#1 {main}
+  thrown in C:\Program Files\Ampps\www\gtonline\edit_profile.php on line 16
+[15-Nov-2025 15:51:37 America/Los_Angeles] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'cs6400_fa25_team65.user' doesn't exist in C:\Program Files\Ampps\www\gtonline\edit_profile.php:16
+Stack trace:
+#0 C:\Program Files\Ampps\www\gtonline\edit_profile.php(16): mysqli_query()
+#1 {main}
+  thrown in C:\Program Files\Ampps\www\gtonline\edit_profile.php on line 16
+[15-Nov-2025 16:01:48 America/Los_Angeles] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'cs6400_fa25_team65.user' doesn't exist in C:\Program Files\Ampps\www\gtonline\view_profile.php:17
+Stack trace:
+#0 C:\Program Files\Ampps\www\gtonline\view_profile.php(17): mysqli_query()
+#1 {main}
+  thrown in C:\Program Files\Ampps\www\gtonline\view_profile.php on line 17
+[15-Nov-2025 16:01:51 America/Los_Angeles] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'cs6400_fa25_team65.user' doesn't exist in C:\Program Files\Ampps\www\gtonline\view_updates.php:16
+Stack trace:
+#0 C:\Program Files\Ampps\www\gtonline\view_updates.php(16): mysqli_query()
+#1 {main}
+  thrown in C:\Program Files\Ampps\www\gtonline\view_updates.php on line 16
+[15-Nov-2025 16:03:08 America/Los_Angeles] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'cs6400_fa25_team65.user' doesn't exist in C:\Program Files\Ampps\www\gtonline\view_updates.php:16
+Stack trace:
+#0 C:\Program Files\Ampps\www\gtonline\view_updates.php(16): mysqli_query()
+#1 {main}
+  thrown in C:\Program Files\Ampps\www\gtonline\view_updates.php on line 16
+[15-Nov-2025 16:04:57 America/Los_Angeles] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'cs6400_fa25_team65.user' doesn't exist in C:\Program Files\Ampps\www\gtonline\view_updates.php:16
+Stack trace:
+#0 C:\Program Files\Ampps\www\gtonline\view_updates.php(16): mysqli_query()
+#1 {main}
+  thrown in C:\Program Files\Ampps\www\gtonline\view_updates.php on line 16
+[15-Nov-2025 16:47:57 America/Los_Angeles] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'cs6400_fa25_team65.user' doesn't exist in C:\Program Files\Ampps\www\gtonline\view_profile.php:17
+Stack trace:
+#0 C:\Program Files\Ampps\www\gtonline\view_profile.php(17): mysqli_query()
+#1 {main}
+  thrown in C:\Program Files\Ampps\www\gtonline\view_profile.php on line 17
+[16-Nov-2025 06:09:13 America/Los_Angeles] PHP Warning:  Undefined variable $user_name in C:\Program Files\Ampps\www\gtonline\view_holidays.php on line 48
+[16-Nov-2025 06:09:13 America/Los_Angeles] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'cs6400_fa25_team65.friendship' doesn't exist in C:\Program Files\Ampps\www\gtonline\view_holidays.php:136
+Stack trace:
+#0 C:\Program Files\Ampps\www\gtonline\view_holidays.php(136): mysqli_query()
+#1 {main}
+  thrown in C:\Program Files\Ampps\www\gtonline\view_holidays.php on line 136
+[16-Nov-2025 06:21:45 America/Los_Angeles] PHP Warning:  Undefined variable $result in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 11
+[16-Nov-2025 06:21:45 America/Los_Angeles] PHP Warning:  Undefined variable $query in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 23
+[16-Nov-2025 06:21:45 America/Los_Angeles] PHP Warning:  Undefined variable $result in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 11
+[16-Nov-2025 06:21:45 America/Los_Angeles] PHP Warning:  Undefined variable $query in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 23
+[16-Nov-2025 06:21:45 America/Los_Angeles] PHP Warning:  Undefined variable $result in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 11
+[16-Nov-2025 06:21:45 America/Los_Angeles] PHP Warning:  Undefined variable $query in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 23
+[16-Nov-2025 06:21:45 America/Los_Angeles] PHP Warning:  Undefined variable $result in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 11
+[16-Nov-2025 06:21:45 America/Los_Angeles] PHP Warning:  Undefined variable $query in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 23
+[16-Nov-2025 06:22:07 America/Los_Angeles] PHP Warning:  Undefined variable $result in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 11
+[16-Nov-2025 06:22:07 America/Los_Angeles] PHP Warning:  Undefined variable $query in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 23
+[16-Nov-2025 06:22:07 America/Los_Angeles] PHP Warning:  Undefined variable $result in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 11
+[16-Nov-2025 06:22:07 America/Los_Angeles] PHP Warning:  Undefined variable $query in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 23
+[16-Nov-2025 06:22:07 America/Los_Angeles] PHP Warning:  Undefined variable $result in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 11
+[16-Nov-2025 06:22:07 America/Los_Angeles] PHP Warning:  Undefined variable $query in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 23
+[16-Nov-2025 06:22:07 America/Los_Angeles] PHP Warning:  Undefined variable $result in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 11
+[16-Nov-2025 06:22:07 America/Los_Angeles] PHP Warning:  Undefined variable $query in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 23
+[16-Nov-2025 06:22:11 America/Los_Angeles] PHP Warning:  Undefined variable $result in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 11
+[16-Nov-2025 06:22:11 America/Los_Angeles] PHP Warning:  Undefined variable $query in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 23
+[16-Nov-2025 06:22:11 America/Los_Angeles] PHP Warning:  Undefined variable $result in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 11
+[16-Nov-2025 06:22:11 America/Los_Angeles] PHP Warning:  Undefined variable $query in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 23
+[16-Nov-2025 06:22:11 America/Los_Angeles] PHP Warning:  Undefined variable $result in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 11
+[16-Nov-2025 06:22:11 America/Los_Angeles] PHP Warning:  Undefined variable $query in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 23
+[16-Nov-2025 06:22:11 America/Los_Angeles] PHP Warning:  Undefined variable $result in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 11
+[16-Nov-2025 06:22:11 America/Los_Angeles] PHP Warning:  Undefined variable $query in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 23
+[16-Nov-2025 06:22:15 America/Los_Angeles] PHP Warning:  Undefined variable $result in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 11
+[16-Nov-2025 06:22:15 America/Los_Angeles] PHP Warning:  Undefined variable $query in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 23
+[16-Nov-2025 06:22:15 America/Los_Angeles] PHP Warning:  Undefined variable $result in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 11
+[16-Nov-2025 06:22:15 America/Los_Angeles] PHP Warning:  Undefined variable $query in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 23
+[16-Nov-2025 06:22:15 America/Los_Angeles] PHP Warning:  Undefined variable $result in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 11
+[16-Nov-2025 06:22:15 America/Los_Angeles] PHP Warning:  Undefined variable $query in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 23
+[16-Nov-2025 06:22:15 America/Los_Angeles] PHP Warning:  Undefined variable $result in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 11
+[16-Nov-2025 06:22:15 America/Los_Angeles] PHP Warning:  Undefined variable $query in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 23
+[16-Nov-2025 06:22:21 America/Los_Angeles] PHP Warning:  Undefined variable $result in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 11
+[16-Nov-2025 06:22:21 America/Los_Angeles] PHP Warning:  Undefined variable $query in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 23
+[16-Nov-2025 06:22:21 America/Los_Angeles] PHP Warning:  Undefined variable $result in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 11
+[16-Nov-2025 06:22:21 America/Los_Angeles] PHP Warning:  Undefined variable $query in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 23
+[16-Nov-2025 06:22:21 America/Los_Angeles] PHP Warning:  Undefined variable $result in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 11
+[16-Nov-2025 06:22:21 America/Los_Angeles] PHP Warning:  Undefined variable $query in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 23
+[16-Nov-2025 06:22:21 America/Los_Angeles] PHP Warning:  Undefined variable $result in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 11
+[16-Nov-2025 06:22:21 America/Los_Angeles] PHP Warning:  Undefined variable $query in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 23
+[16-Nov-2025 06:22:46 America/Los_Angeles] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'cs6400_fa25_team65.user' doesn't exist in C:\Program Files\Ampps\www\gtonline\login.php:27
+Stack trace:
+#0 C:\Program Files\Ampps\www\gtonline\login.php(27): mysqli_query()
+#1 {main}
+  thrown in C:\Program Files\Ampps\www\gtonline\login.php on line 27
+[16-Nov-2025 06:24:53 America/Los_Angeles] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'cs6400_fa25_team65.user' doesn't exist in C:\Program Files\Ampps\www\gtonline\login.php:27
+Stack trace:
+#0 C:\Program Files\Ampps\www\gtonline\login.php(27): mysqli_query()
+#1 {main}
+  thrown in C:\Program Files\Ampps\www\gtonline\login.php on line 27
+[16-Nov-2025 06:25:02 America/Los_Angeles] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'cs6400_fa25_team65.user' doesn't exist in C:\Program Files\Ampps\www\gtonline\login.php:27
+Stack trace:
+#0 C:\Program Files\Ampps\www\gtonline\login.php(27): mysqli_query()
+#1 {main}
+  thrown in C:\Program Files\Ampps\www\gtonline\login.php on line 27
+[16-Nov-2025 06:25:14 America/Los_Angeles] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'cs6400_fa25_team65.user' doesn't exist in C:\Program Files\Ampps\www\gtonline\login.php:27
+Stack trace:
+#0 C:\Program Files\Ampps\www\gtonline\login.php(27): mysqli_query()
+#1 {main}
+  thrown in C:\Program Files\Ampps\www\gtonline\login.php on line 27
+[16-Nov-2025 06:25:19 America/Los_Angeles] PHP Warning:  Undefined variable $result in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 11
+[16-Nov-2025 06:25:19 America/Los_Angeles] PHP Warning:  Undefined variable $query in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 23
+[16-Nov-2025 06:25:19 America/Los_Angeles] PHP Warning:  Undefined variable $result in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 11
+[16-Nov-2025 06:25:19 America/Los_Angeles] PHP Warning:  Undefined variable $query in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 23
+[16-Nov-2025 06:25:19 America/Los_Angeles] PHP Warning:  Undefined variable $result in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 11
+[16-Nov-2025 06:25:19 America/Los_Angeles] PHP Warning:  Undefined variable $query in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 23
+[16-Nov-2025 06:25:19 America/Los_Angeles] PHP Warning:  Undefined variable $result in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 11
+[16-Nov-2025 06:25:19 America/Los_Angeles] PHP Warning:  Undefined variable $query in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 23
+[16-Nov-2025 06:25:38 America/Los_Angeles] PHP Warning:  Undefined variable $result in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 11
+[16-Nov-2025 06:25:38 America/Los_Angeles] PHP Warning:  Undefined variable $query in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 23
+[16-Nov-2025 06:25:38 America/Los_Angeles] PHP Warning:  Undefined variable $result in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 11
+[16-Nov-2025 06:25:38 America/Los_Angeles] PHP Warning:  Undefined variable $query in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 23
+[16-Nov-2025 06:25:38 America/Los_Angeles] PHP Warning:  Undefined variable $result in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 11
+[16-Nov-2025 06:25:38 America/Los_Angeles] PHP Warning:  Undefined variable $query in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 23
+[16-Nov-2025 06:25:38 America/Los_Angeles] PHP Warning:  Undefined variable $result in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 11
+[16-Nov-2025 06:25:38 America/Los_Angeles] PHP Warning:  Undefined variable $query in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 23
+[16-Nov-2025 06:25:42 America/Los_Angeles] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'cs6400_fa25_team65.user' doesn't exist in C:\Program Files\Ampps\www\gtonline\login.php:27
+Stack trace:
+#0 C:\Program Files\Ampps\www\gtonline\login.php(27): mysqli_query()
+#1 {main}
+  thrown in C:\Program Files\Ampps\www\gtonline\login.php on line 27
+[16-Nov-2025 06:25:53 America/Los_Angeles] PHP Warning:  Undefined variable $result in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 11
+[16-Nov-2025 06:25:53 America/Los_Angeles] PHP Warning:  Undefined variable $query in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 23
+[16-Nov-2025 06:25:53 America/Los_Angeles] PHP Warning:  Undefined variable $result in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 11
+[16-Nov-2025 06:25:53 America/Los_Angeles] PHP Warning:  Undefined variable $query in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 23
+[16-Nov-2025 06:25:53 America/Los_Angeles] PHP Warning:  Undefined variable $result in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 11
+[16-Nov-2025 06:25:53 America/Los_Angeles] PHP Warning:  Undefined variable $query in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 23
+[16-Nov-2025 06:25:53 America/Los_Angeles] PHP Warning:  Undefined variable $result in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 11
+[16-Nov-2025 06:25:53 America/Los_Angeles] PHP Warning:  Undefined variable $query in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 23
+[16-Nov-2025 06:25:54 America/Los_Angeles] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'cs6400_fa25_team65.user' doesn't exist in C:\Program Files\Ampps\www\gtonline\login.php:27
+Stack trace:
+#0 C:\Program Files\Ampps\www\gtonline\login.php(27): mysqli_query()
+#1 {main}
+  thrown in C:\Program Files\Ampps\www\gtonline\login.php on line 27
+[16-Nov-2025 06:25:59 America/Los_Angeles] PHP Warning:  Undefined variable $result in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 11
+[16-Nov-2025 06:25:59 America/Los_Angeles] PHP Warning:  Undefined variable $query in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 23
+[16-Nov-2025 06:25:59 America/Los_Angeles] PHP Warning:  Undefined variable $result in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 11
+[16-Nov-2025 06:25:59 America/Los_Angeles] PHP Warning:  Undefined variable $query in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 23
+[16-Nov-2025 06:25:59 America/Los_Angeles] PHP Warning:  Undefined variable $result in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 11
+[16-Nov-2025 06:25:59 America/Los_Angeles] PHP Warning:  Undefined variable $query in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 23
+[16-Nov-2025 06:25:59 America/Los_Angeles] PHP Warning:  Undefined variable $result in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 11
+[16-Nov-2025 06:25:59 America/Los_Angeles] PHP Warning:  Undefined variable $query in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 23
+[16-Nov-2025 06:26:42 America/Los_Angeles] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'cs6400_fa25_team65.user' doesn't exist in C:\Program Files\Ampps\www\gtonline\login.php:27
+Stack trace:
+#0 C:\Program Files\Ampps\www\gtonline\login.php(27): mysqli_query()
+#1 {main}
+  thrown in C:\Program Files\Ampps\www\gtonline\login.php on line 27
+[16-Nov-2025 06:26:51 America/Los_Angeles] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'cs6400_fa25_team65.user' doesn't exist in C:\Program Files\Ampps\www\gtonline\login.php:27
+Stack trace:
+#0 C:\Program Files\Ampps\www\gtonline\login.php(27): mysqli_query()
+#1 {main}
+  thrown in C:\Program Files\Ampps\www\gtonline\login.php on line 27
+[16-Nov-2025 06:26:53 America/Los_Angeles] PHP Warning:  Undefined variable $result in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 11
+[16-Nov-2025 06:26:53 America/Los_Angeles] PHP Warning:  Undefined variable $query in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 23
+[16-Nov-2025 06:26:53 America/Los_Angeles] PHP Warning:  Undefined variable $result in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 11
+[16-Nov-2025 06:26:53 America/Los_Angeles] PHP Warning:  Undefined variable $query in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 23
+[16-Nov-2025 06:26:53 America/Los_Angeles] PHP Warning:  Undefined variable $result in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 11
+[16-Nov-2025 06:26:53 America/Los_Angeles] PHP Warning:  Undefined variable $query in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 23
+[16-Nov-2025 06:26:53 America/Los_Angeles] PHP Warning:  Undefined variable $result in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 11
+[16-Nov-2025 06:26:53 America/Los_Angeles] PHP Warning:  Undefined variable $query in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 23
+[16-Nov-2025 06:26:53 America/Los_Angeles] PHP Warning:  Undefined variable $result in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 11
+[16-Nov-2025 06:26:53 America/Los_Angeles] PHP Warning:  Undefined variable $query in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 23
+[16-Nov-2025 06:26:53 America/Los_Angeles] PHP Warning:  Undefined variable $result in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 11
+[16-Nov-2025 06:26:53 America/Los_Angeles] PHP Warning:  Undefined variable $query in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 23
+[16-Nov-2025 06:26:53 America/Los_Angeles] PHP Warning:  Undefined variable $result in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 11
+[16-Nov-2025 06:26:53 America/Los_Angeles] PHP Warning:  Undefined variable $query in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 23
+[16-Nov-2025 06:26:53 America/Los_Angeles] PHP Warning:  Undefined variable $result in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 11
+[16-Nov-2025 06:26:53 America/Los_Angeles] PHP Warning:  Undefined variable $query in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 23
+[16-Nov-2025 06:26:53 America/Los_Angeles] PHP Warning:  Undefined variable $result in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 11
+[16-Nov-2025 06:26:53 America/Los_Angeles] PHP Warning:  Undefined variable $query in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 23
+[16-Nov-2025 06:26:53 America/Los_Angeles] PHP Warning:  Undefined variable $result in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 11
+[16-Nov-2025 06:26:53 America/Los_Angeles] PHP Warning:  Undefined variable $query in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 23
+[16-Nov-2025 06:26:53 America/Los_Angeles] PHP Warning:  Undefined variable $result in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 11
+[16-Nov-2025 06:26:53 America/Los_Angeles] PHP Warning:  Undefined variable $query in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 23
+[16-Nov-2025 06:26:53 America/Los_Angeles] PHP Warning:  Undefined variable $result in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 11
+[16-Nov-2025 06:26:53 America/Los_Angeles] PHP Warning:  Undefined variable $query in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 23
+[16-Nov-2025 06:26:53 America/Los_Angeles] PHP Warning:  Undefined variable $result in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 11
+[16-Nov-2025 06:26:53 America/Los_Angeles] PHP Warning:  Undefined variable $query in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 23
+[16-Nov-2025 06:26:53 America/Los_Angeles] PHP Warning:  Undefined variable $result in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 11
+[16-Nov-2025 06:26:53 America/Los_Angeles] PHP Warning:  Undefined variable $query in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 23
+[16-Nov-2025 06:26:53 America/Los_Angeles] PHP Warning:  Undefined variable $result in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 11
+[16-Nov-2025 06:26:53 America/Los_Angeles] PHP Warning:  Undefined variable $query in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 23
+[16-Nov-2025 06:26:53 America/Los_Angeles] PHP Warning:  Undefined variable $result in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 11
+[16-Nov-2025 06:26:53 America/Los_Angeles] PHP Warning:  Undefined variable $query in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 23
+[16-Nov-2025 06:26:53 America/Los_Angeles] PHP Warning:  Undefined variable $result in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 11
+[16-Nov-2025 06:26:53 America/Los_Angeles] PHP Warning:  Undefined variable $query in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 23
+[16-Nov-2025 06:26:53 America/Los_Angeles] PHP Warning:  Undefined variable $result in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 11
+[16-Nov-2025 06:26:53 America/Los_Angeles] PHP Warning:  Undefined variable $query in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 23
+[16-Nov-2025 06:26:53 America/Los_Angeles] PHP Warning:  Undefined variable $result in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 11
+[16-Nov-2025 06:26:53 America/Los_Angeles] PHP Warning:  Undefined variable $query in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 23
+[16-Nov-2025 06:26:53 America/Los_Angeles] PHP Warning:  Undefined variable $result in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 11
+[16-Nov-2025 06:26:53 America/Los_Angeles] PHP Warning:  Undefined variable $query in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 23
+[16-Nov-2025 06:27:02 America/Los_Angeles] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'cs6400_fa25_team65.user' doesn't exist in C:\Program Files\Ampps\www\gtonline\login.php:27
+Stack trace:
+#0 C:\Program Files\Ampps\www\gtonline\login.php(27): mysqli_query()
+#1 {main}
+  thrown in C:\Program Files\Ampps\www\gtonline\login.php on line 27
+[16-Nov-2025 06:48:38 America/Los_Angeles] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'cs6400_fa25_team65.user' doesn't exist in C:\Program Files\Ampps\www\gtonline\login.php:27
+Stack trace:
+#0 C:\Program Files\Ampps\www\gtonline\login.php(27): mysqli_query()
+#1 {main}
+  thrown in C:\Program Files\Ampps\www\gtonline\login.php on line 27
+[16-Nov-2025 06:48:48 America/Los_Angeles] PHP Warning:  Undefined variable $result in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 11
+[16-Nov-2025 06:48:48 America/Los_Angeles] PHP Warning:  Undefined variable $query in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 23
+[16-Nov-2025 06:48:48 America/Los_Angeles] PHP Warning:  Undefined variable $result in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 11
+[16-Nov-2025 06:48:48 America/Los_Angeles] PHP Warning:  Undefined variable $query in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 23
+[16-Nov-2025 06:48:48 America/Los_Angeles] PHP Warning:  Undefined variable $result in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 11
+[16-Nov-2025 06:48:48 America/Los_Angeles] PHP Warning:  Undefined variable $query in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 23
+[16-Nov-2025 06:48:48 America/Los_Angeles] PHP Warning:  Undefined variable $result in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 11
+[16-Nov-2025 06:48:48 America/Los_Angeles] PHP Warning:  Undefined variable $query in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 23
+[16-Nov-2025 06:48:51 America/Los_Angeles] PHP Warning:  Undefined variable $result in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 11
+[16-Nov-2025 06:48:51 America/Los_Angeles] PHP Warning:  Undefined variable $query in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 23
+[16-Nov-2025 06:48:51 America/Los_Angeles] PHP Warning:  Undefined variable $result in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 11
+[16-Nov-2025 06:48:51 America/Los_Angeles] PHP Warning:  Undefined variable $query in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 23
+[16-Nov-2025 06:48:51 America/Los_Angeles] PHP Warning:  Undefined variable $result in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 11
+[16-Nov-2025 06:48:51 America/Los_Angeles] PHP Warning:  Undefined variable $query in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 23
+[16-Nov-2025 06:48:51 America/Los_Angeles] PHP Warning:  Undefined variable $result in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 11
+[16-Nov-2025 06:48:51 America/Los_Angeles] PHP Warning:  Undefined variable $query in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 23
+[16-Nov-2025 06:48:53 America/Los_Angeles] PHP Warning:  Undefined variable $result in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 11
+[16-Nov-2025 06:48:53 America/Los_Angeles] PHP Warning:  Undefined variable $query in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 23
+[16-Nov-2025 06:48:53 America/Los_Angeles] PHP Warning:  Undefined variable $result in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 11
+[16-Nov-2025 06:48:53 America/Los_Angeles] PHP Warning:  Undefined variable $query in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 23
+[16-Nov-2025 06:48:53 America/Los_Angeles] PHP Warning:  Undefined variable $result in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 11
+[16-Nov-2025 06:48:53 America/Los_Angeles] PHP Warning:  Undefined variable $query in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 23
+[16-Nov-2025 06:48:53 America/Los_Angeles] PHP Warning:  Undefined variable $result in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 11
+[16-Nov-2025 06:48:53 America/Los_Angeles] PHP Warning:  Undefined variable $query in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 23
+[16-Nov-2025 06:48:56 America/Los_Angeles] PHP Warning:  Undefined variable $result in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 11
+[16-Nov-2025 06:48:56 America/Los_Angeles] PHP Warning:  Undefined variable $query in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 23
+[16-Nov-2025 06:48:56 America/Los_Angeles] PHP Warning:  Undefined variable $result in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 11
+[16-Nov-2025 06:48:56 America/Los_Angeles] PHP Warning:  Undefined variable $query in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 23
+[16-Nov-2025 06:48:56 America/Los_Angeles] PHP Warning:  Undefined variable $result in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 11
+[16-Nov-2025 06:48:56 America/Los_Angeles] PHP Warning:  Undefined variable $query in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 23
+[16-Nov-2025 06:48:56 America/Los_Angeles] PHP Warning:  Undefined variable $result in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 11
+[16-Nov-2025 06:48:56 America/Los_Angeles] PHP Warning:  Undefined variable $query in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 23
+[16-Nov-2025 10:43:49 America/Los_Angeles] PHP Warning:  Undefined variable $result in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 11
+[16-Nov-2025 10:43:49 America/Los_Angeles] PHP Warning:  Undefined variable $query in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 23
+[16-Nov-2025 10:43:49 America/Los_Angeles] PHP Warning:  Undefined variable $result in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 11
+[16-Nov-2025 10:43:49 America/Los_Angeles] PHP Warning:  Undefined variable $query in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 23
+[16-Nov-2025 10:43:49 America/Los_Angeles] PHP Warning:  Undefined variable $result in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 11
+[16-Nov-2025 10:43:49 America/Los_Angeles] PHP Warning:  Undefined variable $query in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 23
+[16-Nov-2025 10:43:49 America/Los_Angeles] PHP Warning:  Undefined variable $result in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 11
+[16-Nov-2025 10:43:49 America/Los_Angeles] PHP Warning:  Undefined variable $query in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 23
+[16-Nov-2025 10:44:05 America/Los_Angeles] PHP Warning:  Undefined variable $result in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 11
+[16-Nov-2025 10:44:05 America/Los_Angeles] PHP Warning:  Undefined variable $query in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 23
+[16-Nov-2025 10:44:05 America/Los_Angeles] PHP Warning:  Undefined variable $result in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 11
+[16-Nov-2025 10:44:05 America/Los_Angeles] PHP Warning:  Undefined variable $query in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 23
+[16-Nov-2025 10:44:05 America/Los_Angeles] PHP Warning:  Undefined variable $result in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 11
+[16-Nov-2025 10:44:05 America/Los_Angeles] PHP Warning:  Undefined variable $query in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 23
+[16-Nov-2025 10:44:05 America/Los_Angeles] PHP Warning:  Undefined variable $result in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 11
+[16-Nov-2025 10:44:05 America/Los_Angeles] PHP Warning:  Undefined variable $query in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 23
+[16-Nov-2025 10:44:09 America/Los_Angeles] PHP Warning:  Undefined variable $result in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 11
+[16-Nov-2025 10:44:09 America/Los_Angeles] PHP Warning:  Undefined variable $query in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 23
+[16-Nov-2025 10:44:09 America/Los_Angeles] PHP Warning:  Undefined variable $result in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 11
+[16-Nov-2025 10:44:09 America/Los_Angeles] PHP Warning:  Undefined variable $query in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 23
+[16-Nov-2025 10:44:09 America/Los_Angeles] PHP Warning:  Undefined variable $result in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 11
+[16-Nov-2025 10:44:09 America/Los_Angeles] PHP Warning:  Undefined variable $query in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 23
+[16-Nov-2025 10:44:09 America/Los_Angeles] PHP Warning:  Undefined variable $result in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 11
+[16-Nov-2025 10:44:09 America/Los_Angeles] PHP Warning:  Undefined variable $query in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 23
+[16-Nov-2025 10:44:16 America/Los_Angeles] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'cs6400_fa25_team65.user' doesn't exist in C:\Program Files\Ampps\www\gtonline\login.php:27
+Stack trace:
+#0 C:\Program Files\Ampps\www\gtonline\login.php(27): mysqli_query()
+#1 {main}
+  thrown in C:\Program Files\Ampps\www\gtonline\login.php on line 27
+[16-Nov-2025 10:44:24 America/Los_Angeles] PHP Warning:  Undefined variable $result in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 11
+[16-Nov-2025 10:44:24 America/Los_Angeles] PHP Warning:  Undefined variable $query in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 23
+[16-Nov-2025 10:44:24 America/Los_Angeles] PHP Warning:  Undefined variable $result in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 11
+[16-Nov-2025 10:44:24 America/Los_Angeles] PHP Warning:  Undefined variable $query in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 23
+[16-Nov-2025 10:44:24 America/Los_Angeles] PHP Warning:  Undefined variable $result in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 11
+[16-Nov-2025 10:44:24 America/Los_Angeles] PHP Warning:  Undefined variable $query in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 23
+[16-Nov-2025 10:44:24 America/Los_Angeles] PHP Warning:  Undefined variable $result in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 11
+[16-Nov-2025 10:44:24 America/Los_Angeles] PHP Warning:  Undefined variable $query in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 23
+[16-Nov-2025 10:44:41 America/Los_Angeles] PHP Warning:  Undefined variable $result in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 11
+[16-Nov-2025 10:44:41 America/Los_Angeles] PHP Warning:  Undefined variable $query in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 23
+[16-Nov-2025 10:44:41 America/Los_Angeles] PHP Warning:  Undefined variable $result in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 11
+[16-Nov-2025 10:44:41 America/Los_Angeles] PHP Warning:  Undefined variable $query in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 23
+[16-Nov-2025 10:44:41 America/Los_Angeles] PHP Warning:  Undefined variable $result in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 11
+[16-Nov-2025 10:44:41 America/Los_Angeles] PHP Warning:  Undefined variable $query in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 23
+[16-Nov-2025 10:44:41 America/Los_Angeles] PHP Warning:  Undefined variable $result in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 11
+[16-Nov-2025 10:44:41 America/Los_Angeles] PHP Warning:  Undefined variable $query in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 23
+[16-Nov-2025 10:44:48 America/Los_Angeles] PHP Warning:  Undefined variable $result in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 11
+[16-Nov-2025 10:44:48 America/Los_Angeles] PHP Warning:  Undefined variable $query in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 23
+[16-Nov-2025 10:44:48 America/Los_Angeles] PHP Warning:  Undefined variable $result in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 11
+[16-Nov-2025 10:44:48 America/Los_Angeles] PHP Warning:  Undefined variable $query in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 23
+[16-Nov-2025 10:44:48 America/Los_Angeles] PHP Warning:  Undefined variable $result in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 11
+[16-Nov-2025 10:44:48 America/Los_Angeles] PHP Warning:  Undefined variable $query in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 23
+[16-Nov-2025 10:44:48 America/Los_Angeles] PHP Warning:  Undefined variable $result in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 11
+[16-Nov-2025 10:44:48 America/Los_Angeles] PHP Warning:  Undefined variable $query in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 23
+[16-Nov-2025 10:44:56 America/Los_Angeles] PHP Warning:  Undefined variable $result in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 11
+[16-Nov-2025 10:44:56 America/Los_Angeles] PHP Warning:  Undefined variable $query in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 23
+[16-Nov-2025 10:44:56 America/Los_Angeles] PHP Warning:  Undefined variable $result in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 11
+[16-Nov-2025 10:44:56 America/Los_Angeles] PHP Warning:  Undefined variable $query in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 23
+[16-Nov-2025 10:44:56 America/Los_Angeles] PHP Warning:  Undefined variable $result in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 11
+[16-Nov-2025 10:44:56 America/Los_Angeles] PHP Warning:  Undefined variable $query in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 23
+[16-Nov-2025 10:44:56 America/Los_Angeles] PHP Warning:  Undefined variable $result in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 11
+[16-Nov-2025 10:44:56 America/Los_Angeles] PHP Warning:  Undefined variable $query in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 23
+[16-Nov-2025 10:45:02 America/Los_Angeles] PHP Warning:  Undefined variable $result in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 11
+[16-Nov-2025 10:45:02 America/Los_Angeles] PHP Warning:  Undefined variable $query in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 23
+[16-Nov-2025 10:45:02 America/Los_Angeles] PHP Warning:  Undefined variable $result in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 11
+[16-Nov-2025 10:45:02 America/Los_Angeles] PHP Warning:  Undefined variable $query in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 23
+[16-Nov-2025 10:45:02 America/Los_Angeles] PHP Warning:  Undefined variable $result in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 11
+[16-Nov-2025 10:45:02 America/Los_Angeles] PHP Warning:  Undefined variable $query in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 23
+[16-Nov-2025 10:45:02 America/Los_Angeles] PHP Warning:  Undefined variable $result in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 11
+[16-Nov-2025 10:45:02 America/Los_Angeles] PHP Warning:  Undefined variable $query in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 23
+[16-Nov-2025 10:47:19 America/Los_Angeles] PHP Warning:  Undefined variable $result in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 11
+[16-Nov-2025 10:47:19 America/Los_Angeles] PHP Warning:  Undefined variable $query in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 23
+[16-Nov-2025 10:47:19 America/Los_Angeles] PHP Warning:  Undefined variable $result in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 11
+[16-Nov-2025 10:47:19 America/Los_Angeles] PHP Warning:  Undefined variable $query in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 23
+[16-Nov-2025 10:47:19 America/Los_Angeles] PHP Warning:  Undefined variable $result in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 11
+[16-Nov-2025 10:47:19 America/Los_Angeles] PHP Warning:  Undefined variable $query in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 23
+[16-Nov-2025 10:47:19 America/Los_Angeles] PHP Warning:  Undefined variable $result in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 11
+[16-Nov-2025 10:47:19 America/Los_Angeles] PHP Warning:  Undefined variable $query in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 23
+[16-Nov-2025 10:47:35 America/Los_Angeles] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'cs6400_fa25_team65.user' doesn't exist in C:\Program Files\Ampps\www\gtonline\login.php:27
+Stack trace:
+#0 C:\Program Files\Ampps\www\gtonline\login.php(27): mysqli_query()
+#1 {main}
+  thrown in C:\Program Files\Ampps\www\gtonline\login.php on line 27
+[16-Nov-2025 10:47:42 America/Los_Angeles] PHP Warning:  Undefined variable $user_name in C:\Program Files\Ampps\www\gtonline\view_holidays.php on line 48
+[16-Nov-2025 10:47:42 America/Los_Angeles] PHP Warning:  Undefined array key "email" in C:\Program Files\Ampps\www\gtonline\view_holidays.php on line 132
+[16-Nov-2025 10:47:42 America/Los_Angeles] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'cs6400_fa25_team65.friendship' doesn't exist in C:\Program Files\Ampps\www\gtonline\view_holidays.php:136
+Stack trace:
+#0 C:\Program Files\Ampps\www\gtonline\view_holidays.php(136): mysqli_query()
+#1 {main}
+  thrown in C:\Program Files\Ampps\www\gtonline\view_holidays.php on line 136
+[16-Nov-2025 10:49:31 America/Los_Angeles] PHP Warning:  Undefined variable $user_name in C:\Program Files\Ampps\www\gtonline\view_holidays.php on line 48
+[16-Nov-2025 10:49:31 America/Los_Angeles] PHP Warning:  Undefined array key "email" in C:\Program Files\Ampps\www\gtonline\view_holidays.php on line 132
+[16-Nov-2025 10:49:31 America/Los_Angeles] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'cs6400_fa25_team65.friendship' doesn't exist in C:\Program Files\Ampps\www\gtonline\view_holidays.php:136
+Stack trace:
+#0 C:\Program Files\Ampps\www\gtonline\view_holidays.php(136): mysqli_query()
+#1 {main}
+  thrown in C:\Program Files\Ampps\www\gtonline\view_holidays.php on line 136
+[16-Nov-2025 10:49:34 America/Los_Angeles] PHP Warning:  Undefined variable $user_name in C:\Program Files\Ampps\www\gtonline\view_holidays.php on line 48
+[16-Nov-2025 10:49:34 America/Los_Angeles] PHP Warning:  Undefined array key "email" in C:\Program Files\Ampps\www\gtonline\view_holidays.php on line 132
+[16-Nov-2025 10:49:34 America/Los_Angeles] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'cs6400_fa25_team65.friendship' doesn't exist in C:\Program Files\Ampps\www\gtonline\view_holidays.php:136
+Stack trace:
+#0 C:\Program Files\Ampps\www\gtonline\view_holidays.php(136): mysqli_query()
+#1 {main}
+  thrown in C:\Program Files\Ampps\www\gtonline\view_holidays.php on line 136
+[16-Nov-2025 10:49:35 America/Los_Angeles] PHP Warning:  Undefined variable $user_name in C:\Program Files\Ampps\www\gtonline\view_holidays.php on line 48
+[16-Nov-2025 10:49:35 America/Los_Angeles] PHP Warning:  Undefined array key "email" in C:\Program Files\Ampps\www\gtonline\view_holidays.php on line 132
+[16-Nov-2025 10:49:35 America/Los_Angeles] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'cs6400_fa25_team65.friendship' doesn't exist in C:\Program Files\Ampps\www\gtonline\view_holidays.php:136
+Stack trace:
+#0 C:\Program Files\Ampps\www\gtonline\view_holidays.php(136): mysqli_query()
+#1 {main}
+  thrown in C:\Program Files\Ampps\www\gtonline\view_holidays.php on line 136
+[16-Nov-2025 10:49:35 America/Los_Angeles] PHP Warning:  Undefined variable $user_name in C:\Program Files\Ampps\www\gtonline\view_holidays.php on line 48
+[16-Nov-2025 10:49:35 America/Los_Angeles] PHP Warning:  Undefined array key "email" in C:\Program Files\Ampps\www\gtonline\view_holidays.php on line 132
+[16-Nov-2025 10:49:35 America/Los_Angeles] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'cs6400_fa25_team65.friendship' doesn't exist in C:\Program Files\Ampps\www\gtonline\view_holidays.php:136
+Stack trace:
+#0 C:\Program Files\Ampps\www\gtonline\view_holidays.php(136): mysqli_query()
+#1 {main}
+  thrown in C:\Program Files\Ampps\www\gtonline\view_holidays.php on line 136
+[16-Nov-2025 10:49:42 America/Los_Angeles] PHP Warning:  Undefined variable $user_name in C:\Program Files\Ampps\www\gtonline\view_holidays.php on line 48
+[16-Nov-2025 10:49:42 America/Los_Angeles] PHP Warning:  Undefined array key "email" in C:\Program Files\Ampps\www\gtonline\view_holidays.php on line 132
+[16-Nov-2025 10:49:42 America/Los_Angeles] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'cs6400_fa25_team65.friendship' doesn't exist in C:\Program Files\Ampps\www\gtonline\view_holidays.php:136
+Stack trace:
+#0 C:\Program Files\Ampps\www\gtonline\view_holidays.php(136): mysqli_query()
+#1 {main}
+  thrown in C:\Program Files\Ampps\www\gtonline\view_holidays.php on line 136
+[16-Nov-2025 10:49:43 America/Los_Angeles] PHP Warning:  Undefined variable $user_name in C:\Program Files\Ampps\www\gtonline\view_holidays.php on line 48
+[16-Nov-2025 10:49:43 America/Los_Angeles] PHP Warning:  Undefined array key "email" in C:\Program Files\Ampps\www\gtonline\view_holidays.php on line 132
+[16-Nov-2025 10:49:43 America/Los_Angeles] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'cs6400_fa25_team65.friendship' doesn't exist in C:\Program Files\Ampps\www\gtonline\view_holidays.php:136
+Stack trace:
+#0 C:\Program Files\Ampps\www\gtonline\view_holidays.php(136): mysqli_query()
+#1 {main}
+  thrown in C:\Program Files\Ampps\www\gtonline\view_holidays.php on line 136
+[16-Nov-2025 10:49:43 America/Los_Angeles] PHP Warning:  Undefined variable $user_name in C:\Program Files\Ampps\www\gtonline\view_holidays.php on line 48
+[16-Nov-2025 10:49:43 America/Los_Angeles] PHP Warning:  Undefined array key "email" in C:\Program Files\Ampps\www\gtonline\view_holidays.php on line 132
+[16-Nov-2025 10:49:43 America/Los_Angeles] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'cs6400_fa25_team65.friendship' doesn't exist in C:\Program Files\Ampps\www\gtonline\view_holidays.php:136
+Stack trace:
+#0 C:\Program Files\Ampps\www\gtonline\view_holidays.php(136): mysqli_query()
+#1 {main}
+  thrown in C:\Program Files\Ampps\www\gtonline\view_holidays.php on line 136
+[16-Nov-2025 10:49:43 America/Los_Angeles] PHP Warning:  Undefined variable $user_name in C:\Program Files\Ampps\www\gtonline\view_holidays.php on line 48
+[16-Nov-2025 10:49:43 America/Los_Angeles] PHP Warning:  Undefined array key "email" in C:\Program Files\Ampps\www\gtonline\view_holidays.php on line 132
+[16-Nov-2025 10:49:43 America/Los_Angeles] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'cs6400_fa25_team65.friendship' doesn't exist in C:\Program Files\Ampps\www\gtonline\view_holidays.php:136
+Stack trace:
+#0 C:\Program Files\Ampps\www\gtonline\view_holidays.php(136): mysqli_query()
+#1 {main}
+  thrown in C:\Program Files\Ampps\www\gtonline\view_holidays.php on line 136
+[16-Nov-2025 10:49:43 America/Los_Angeles] PHP Warning:  Undefined variable $user_name in C:\Program Files\Ampps\www\gtonline\view_holidays.php on line 48
+[16-Nov-2025 10:49:43 America/Los_Angeles] PHP Warning:  Undefined array key "email" in C:\Program Files\Ampps\www\gtonline\view_holidays.php on line 132
+[16-Nov-2025 10:49:43 America/Los_Angeles] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'cs6400_fa25_team65.friendship' doesn't exist in C:\Program Files\Ampps\www\gtonline\view_holidays.php:136
+Stack trace:
+#0 C:\Program Files\Ampps\www\gtonline\view_holidays.php(136): mysqli_query()
+#1 {main}
+  thrown in C:\Program Files\Ampps\www\gtonline\view_holidays.php on line 136
+[16-Nov-2025 10:49:43 America/Los_Angeles] PHP Warning:  Undefined variable $user_name in C:\Program Files\Ampps\www\gtonline\view_holidays.php on line 48
+[16-Nov-2025 10:49:43 America/Los_Angeles] PHP Warning:  Undefined array key "email" in C:\Program Files\Ampps\www\gtonline\view_holidays.php on line 132
+[16-Nov-2025 10:49:43 America/Los_Angeles] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'cs6400_fa25_team65.friendship' doesn't exist in C:\Program Files\Ampps\www\gtonline\view_holidays.php:136
+Stack trace:
+#0 C:\Program Files\Ampps\www\gtonline\view_holidays.php(136): mysqli_query()
+#1 {main}
+  thrown in C:\Program Files\Ampps\www\gtonline\view_holidays.php on line 136
+[16-Nov-2025 10:49:45 America/Los_Angeles] PHP Warning:  Undefined variable $user_name in C:\Program Files\Ampps\www\gtonline\view_holidays.php on line 48
+[16-Nov-2025 10:49:45 America/Los_Angeles] PHP Warning:  Undefined array key "email" in C:\Program Files\Ampps\www\gtonline\view_holidays.php on line 132
+[16-Nov-2025 10:49:45 America/Los_Angeles] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'cs6400_fa25_team65.friendship' doesn't exist in C:\Program Files\Ampps\www\gtonline\view_holidays.php:136
+Stack trace:
+#0 C:\Program Files\Ampps\www\gtonline\view_holidays.php(136): mysqli_query()
+#1 {main}
+  thrown in C:\Program Files\Ampps\www\gtonline\view_holidays.php on line 136
+[16-Nov-2025 10:49:46 America/Los_Angeles] PHP Warning:  Undefined variable $user_name in C:\Program Files\Ampps\www\gtonline\view_holidays.php on line 48
+[16-Nov-2025 10:49:46 America/Los_Angeles] PHP Warning:  Undefined array key "email" in C:\Program Files\Ampps\www\gtonline\view_holidays.php on line 132
+[16-Nov-2025 10:49:46 America/Los_Angeles] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'cs6400_fa25_team65.friendship' doesn't exist in C:\Program Files\Ampps\www\gtonline\view_holidays.php:136
+Stack trace:
+#0 C:\Program Files\Ampps\www\gtonline\view_holidays.php(136): mysqli_query()
+#1 {main}
+  thrown in C:\Program Files\Ampps\www\gtonline\view_holidays.php on line 136
+[16-Nov-2025 10:49:51 America/Los_Angeles] PHP Warning:  Undefined variable $result in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 11
+[16-Nov-2025 10:49:51 America/Los_Angeles] PHP Warning:  Undefined variable $query in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 23
+[16-Nov-2025 10:49:51 America/Los_Angeles] PHP Warning:  Undefined variable $result in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 11
+[16-Nov-2025 10:49:51 America/Los_Angeles] PHP Warning:  Undefined variable $query in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 23
+[16-Nov-2025 10:49:51 America/Los_Angeles] PHP Warning:  Undefined variable $result in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 11
+[16-Nov-2025 10:49:51 America/Los_Angeles] PHP Warning:  Undefined variable $query in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 23
+[16-Nov-2025 10:49:51 America/Los_Angeles] PHP Warning:  Undefined variable $result in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 11
+[16-Nov-2025 10:49:51 America/Los_Angeles] PHP Warning:  Undefined variable $query in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 23
+[16-Nov-2025 10:49:58 America/Los_Angeles] PHP Warning:  Undefined variable $user_name in C:\Program Files\Ampps\www\gtonline\view_holidays.php on line 48
+[16-Nov-2025 10:49:58 America/Los_Angeles] PHP Warning:  Undefined array key "email" in C:\Program Files\Ampps\www\gtonline\view_holidays.php on line 132
+[16-Nov-2025 10:49:58 America/Los_Angeles] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'cs6400_fa25_team65.friendship' doesn't exist in C:\Program Files\Ampps\www\gtonline\view_holidays.php:136
+Stack trace:
+#0 C:\Program Files\Ampps\www\gtonline\view_holidays.php(136): mysqli_query()
+#1 {main}
+  thrown in C:\Program Files\Ampps\www\gtonline\view_holidays.php on line 136
+[16-Nov-2025 10:51:31 America/Los_Angeles] PHP Warning:  Undefined variable $result in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 11
+[16-Nov-2025 10:51:31 America/Los_Angeles] PHP Warning:  Undefined variable $query in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 23
+[16-Nov-2025 10:51:31 America/Los_Angeles] PHP Warning:  Undefined variable $result in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 11
+[16-Nov-2025 10:51:31 America/Los_Angeles] PHP Warning:  Undefined variable $query in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 23
+[16-Nov-2025 10:51:31 America/Los_Angeles] PHP Warning:  Undefined variable $result in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 11
+[16-Nov-2025 10:51:31 America/Los_Angeles] PHP Warning:  Undefined variable $query in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 23
+[16-Nov-2025 10:51:31 America/Los_Angeles] PHP Warning:  Undefined variable $result in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 11
+[16-Nov-2025 10:51:31 America/Los_Angeles] PHP Warning:  Undefined variable $query in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 23
+[16-Nov-2025 10:51:40 America/Los_Angeles] PHP Warning:  Undefined variable $user_name in C:\Program Files\Ampps\www\gtonline\view_holidays.php on line 48
+[16-Nov-2025 10:51:40 America/Los_Angeles] PHP Warning:  Undefined array key "email" in C:\Program Files\Ampps\www\gtonline\view_holidays.php on line 132
+[16-Nov-2025 10:51:40 America/Los_Angeles] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'cs6400_fa25_team65.friendship' doesn't exist in C:\Program Files\Ampps\www\gtonline\view_holidays.php:136
+Stack trace:
+#0 C:\Program Files\Ampps\www\gtonline\view_holidays.php(136): mysqli_query()
+#1 {main}
+  thrown in C:\Program Files\Ampps\www\gtonline\view_holidays.php on line 136
+[16-Nov-2025 10:51:58 America/Los_Angeles] PHP Warning:  Undefined variable $result in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 11
+[16-Nov-2025 10:51:58 America/Los_Angeles] PHP Warning:  Undefined variable $query in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 23
+[16-Nov-2025 10:51:58 America/Los_Angeles] PHP Warning:  Undefined variable $result in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 11
+[16-Nov-2025 10:51:58 America/Los_Angeles] PHP Warning:  Undefined variable $query in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 23
+[16-Nov-2025 10:51:58 America/Los_Angeles] PHP Warning:  Undefined variable $result in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 11
+[16-Nov-2025 10:51:58 America/Los_Angeles] PHP Warning:  Undefined variable $query in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 23
+[16-Nov-2025 10:51:58 America/Los_Angeles] PHP Warning:  Undefined variable $result in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 11
+[16-Nov-2025 10:51:58 America/Los_Angeles] PHP Warning:  Undefined variable $query in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 23
+[16-Nov-2025 10:52:01 America/Los_Angeles] PHP Warning:  Undefined variable $user_name in C:\Program Files\Ampps\www\gtonline\view_holidays.php on line 48
+[16-Nov-2025 10:52:01 America/Los_Angeles] PHP Warning:  Undefined array key "email" in C:\Program Files\Ampps\www\gtonline\view_holidays.php on line 132
+[16-Nov-2025 10:52:01 America/Los_Angeles] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'cs6400_fa25_team65.friendship' doesn't exist in C:\Program Files\Ampps\www\gtonline\view_holidays.php:136
+Stack trace:
+#0 C:\Program Files\Ampps\www\gtonline\view_holidays.php(136): mysqli_query()
+#1 {main}
+  thrown in C:\Program Files\Ampps\www\gtonline\view_holidays.php on line 136
+[16-Nov-2025 10:52:39 America/Los_Angeles] PHP Warning:  Undefined variable $user_name in C:\Program Files\Ampps\www\gtonline\view_holidays.php on line 48
+[16-Nov-2025 10:52:39 America/Los_Angeles] PHP Warning:  Undefined array key "email" in C:\Program Files\Ampps\www\gtonline\view_holidays.php on line 132
+[16-Nov-2025 10:52:39 America/Los_Angeles] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'cs6400_fa25_team65.friendship' doesn't exist in C:\Program Files\Ampps\www\gtonline\view_holidays.php:136
+Stack trace:
+#0 C:\Program Files\Ampps\www\gtonline\view_holidays.php(136): mysqli_query()
+#1 {main}
+  thrown in C:\Program Files\Ampps\www\gtonline\view_holidays.php on line 136
+[16-Nov-2025 10:52:45 America/Los_Angeles] PHP Warning:  Undefined variable $user_name in C:\Program Files\Ampps\www\gtonline\view_holidays.php on line 48
+[16-Nov-2025 10:52:45 America/Los_Angeles] PHP Warning:  Undefined array key "email" in C:\Program Files\Ampps\www\gtonline\view_holidays.php on line 132
+[16-Nov-2025 10:52:45 America/Los_Angeles] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'cs6400_fa25_team65.friendship' doesn't exist in C:\Program Files\Ampps\www\gtonline\view_holidays.php:136
+Stack trace:
+#0 C:\Program Files\Ampps\www\gtonline\view_holidays.php(136): mysqli_query()
+#1 {main}
+  thrown in C:\Program Files\Ampps\www\gtonline\view_holidays.php on line 136
+[16-Nov-2025 12:45:15 America/Los_Angeles] PHP Warning:  Undefined variable $user_name in C:\Program Files\Ampps\www\gtonline\view_holidays.php on line 48
+[16-Nov-2025 12:45:15 America/Los_Angeles] PHP Warning:  Undefined array key "email" in C:\Program Files\Ampps\www\gtonline\view_holidays.php on line 132
+[16-Nov-2025 12:45:15 America/Los_Angeles] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'cs6400_fa25_team65.friendship' doesn't exist in C:\Program Files\Ampps\www\gtonline\view_holidays.php:136
+Stack trace:
+#0 C:\Program Files\Ampps\www\gtonline\view_holidays.php(136): mysqli_query()
+#1 {main}
+  thrown in C:\Program Files\Ampps\www\gtonline\view_holidays.php on line 136
+[16-Nov-2025 13:26:27 America/Los_Angeles] PHP Warning:  Undefined variable $result in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 11
+[16-Nov-2025 13:26:27 America/Los_Angeles] PHP Warning:  Undefined variable $query in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 23
+[16-Nov-2025 13:26:27 America/Los_Angeles] PHP Warning:  Undefined variable $result in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 11
+[16-Nov-2025 13:26:27 America/Los_Angeles] PHP Warning:  Undefined variable $query in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 23
+[16-Nov-2025 13:26:27 America/Los_Angeles] PHP Warning:  Undefined variable $result in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 11
+[16-Nov-2025 13:26:27 America/Los_Angeles] PHP Warning:  Undefined variable $query in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 23
+[16-Nov-2025 13:26:27 America/Los_Angeles] PHP Warning:  Undefined variable $result in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 11
+[16-Nov-2025 13:26:27 America/Los_Angeles] PHP Warning:  Undefined variable $query in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 23
+[16-Nov-2025 13:31:36 America/Los_Angeles] PHP Warning:  Undefined variable $result in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 11
+[16-Nov-2025 13:31:36 America/Los_Angeles] PHP Warning:  Undefined variable $query in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 23
+[16-Nov-2025 13:31:36 America/Los_Angeles] PHP Warning:  Undefined variable $result in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 11
+[16-Nov-2025 13:31:36 America/Los_Angeles] PHP Warning:  Undefined variable $query in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 23
+[16-Nov-2025 13:31:36 America/Los_Angeles] PHP Warning:  Undefined variable $result in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 11
+[16-Nov-2025 13:31:36 America/Los_Angeles] PHP Warning:  Undefined variable $query in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 23
+[16-Nov-2025 13:31:36 America/Los_Angeles] PHP Warning:  Undefined variable $result in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 11
+[16-Nov-2025 13:31:36 America/Los_Angeles] PHP Warning:  Undefined variable $query in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 23
+[16-Nov-2025 13:51:53 America/Los_Angeles] PHP Warning:  Undefined variable $result in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 11
+[16-Nov-2025 13:51:53 America/Los_Angeles] PHP Warning:  Undefined variable $query in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 23
+[16-Nov-2025 13:51:53 America/Los_Angeles] PHP Warning:  Undefined variable $result in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 11
+[16-Nov-2025 13:51:53 America/Los_Angeles] PHP Warning:  Undefined variable $query in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 23
+[16-Nov-2025 13:51:53 America/Los_Angeles] PHP Warning:  Undefined variable $result in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 11
+[16-Nov-2025 13:51:53 America/Los_Angeles] PHP Warning:  Undefined variable $query in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 23
+[16-Nov-2025 13:51:53 America/Los_Angeles] PHP Warning:  Undefined variable $result in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 11
+[16-Nov-2025 13:51:53 America/Los_Angeles] PHP Warning:  Undefined variable $query in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 23
+[16-Nov-2025 13:57:36 America/Los_Angeles] PHP Warning:  Undefined variable $result in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 11
+[16-Nov-2025 13:57:36 America/Los_Angeles] PHP Warning:  Undefined variable $query in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 23
+[16-Nov-2025 13:57:36 America/Los_Angeles] PHP Warning:  Undefined variable $result in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 11
+[16-Nov-2025 13:57:36 America/Los_Angeles] PHP Warning:  Undefined variable $query in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 23
+[16-Nov-2025 13:57:36 America/Los_Angeles] PHP Warning:  Undefined variable $result in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 11
+[16-Nov-2025 13:57:36 America/Los_Angeles] PHP Warning:  Undefined variable $query in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 23
+[16-Nov-2025 13:57:36 America/Los_Angeles] PHP Warning:  Undefined variable $result in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 11
+[16-Nov-2025 13:57:36 America/Los_Angeles] PHP Warning:  Undefined variable $query in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 23
+[16-Nov-2025 13:58:42 America/Los_Angeles] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'cs6400_fa25_team65.user' doesn't exist in C:\Program Files\Ampps\www\gtonline\login.php:27
+Stack trace:
+#0 C:\Program Files\Ampps\www\gtonline\login.php(27): mysqli_query()
+#1 {main}
+  thrown in C:\Program Files\Ampps\www\gtonline\login.php on line 27
+[16-Nov-2025 13:58:47 America/Los_Angeles] PHP Warning:  Undefined variable $result in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 11
+[16-Nov-2025 13:58:47 America/Los_Angeles] PHP Warning:  Undefined variable $query in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 23
+[16-Nov-2025 13:58:47 America/Los_Angeles] PHP Warning:  Undefined variable $result in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 11
+[16-Nov-2025 13:58:47 America/Los_Angeles] PHP Warning:  Undefined variable $query in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 23
+[16-Nov-2025 13:58:47 America/Los_Angeles] PHP Warning:  Undefined variable $result in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 11
+[16-Nov-2025 13:58:47 America/Los_Angeles] PHP Warning:  Undefined variable $query in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 23
+[16-Nov-2025 13:58:47 America/Los_Angeles] PHP Warning:  Undefined variable $result in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 11
+[16-Nov-2025 13:58:47 America/Los_Angeles] PHP Warning:  Undefined variable $query in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 23
+[16-Nov-2025 13:59:26 America/Los_Angeles] PHP Warning:  Undefined variable $user_name in C:\Program Files\Ampps\www\gtonline\view_holidays.php on line 48
+[16-Nov-2025 13:59:26 America/Los_Angeles] PHP Warning:  Undefined array key "email" in C:\Program Files\Ampps\www\gtonline\view_holidays.php on line 132
+[16-Nov-2025 13:59:26 America/Los_Angeles] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'cs6400_fa25_team65.friendship' doesn't exist in C:\Program Files\Ampps\www\gtonline\view_holidays.php:136
+Stack trace:
+#0 C:\Program Files\Ampps\www\gtonline\view_holidays.php(136): mysqli_query()
+#1 {main}
+  thrown in C:\Program Files\Ampps\www\gtonline\view_holidays.php on line 136
+[16-Nov-2025 14:01:14 America/Los_Angeles] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'cs6400_fa25_team65.user' doesn't exist in C:\Program Files\Ampps\www\gtonline\login.php:27
+Stack trace:
+#0 C:\Program Files\Ampps\www\gtonline\login.php(27): mysqli_query()
+#1 {main}
+  thrown in C:\Program Files\Ampps\www\gtonline\login.php on line 27
+[16-Nov-2025 14:01:16 America/Los_Angeles] PHP Warning:  Undefined variable $result in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 11
+[16-Nov-2025 14:01:16 America/Los_Angeles] PHP Warning:  Undefined variable $query in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 23
+[16-Nov-2025 14:01:16 America/Los_Angeles] PHP Warning:  Undefined variable $result in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 11
+[16-Nov-2025 14:01:16 America/Los_Angeles] PHP Warning:  Undefined variable $query in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 23
+[16-Nov-2025 14:01:16 America/Los_Angeles] PHP Warning:  Undefined variable $result in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 11
+[16-Nov-2025 14:01:16 America/Los_Angeles] PHP Warning:  Undefined variable $query in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 23
+[16-Nov-2025 14:01:16 America/Los_Angeles] PHP Warning:  Undefined variable $result in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 11
+[16-Nov-2025 14:01:16 America/Los_Angeles] PHP Warning:  Undefined variable $query in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 23
+[16-Nov-2025 14:02:12 America/Los_Angeles] PHP Warning:  Undefined variable $result in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 11
+[16-Nov-2025 14:02:12 America/Los_Angeles] PHP Warning:  Undefined variable $query in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 23
+[16-Nov-2025 14:02:12 America/Los_Angeles] PHP Warning:  Undefined variable $result in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 11
+[16-Nov-2025 14:02:12 America/Los_Angeles] PHP Warning:  Undefined variable $query in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 23
+[16-Nov-2025 14:02:12 America/Los_Angeles] PHP Warning:  Undefined variable $result in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 11
+[16-Nov-2025 14:02:12 America/Los_Angeles] PHP Warning:  Undefined variable $query in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 23
+[16-Nov-2025 14:02:12 America/Los_Angeles] PHP Warning:  Undefined variable $result in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 11
+[16-Nov-2025 14:02:12 America/Los_Angeles] PHP Warning:  Undefined variable $query in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 23
+[16-Nov-2025 14:03:09 America/Los_Angeles] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'cs6400_fa25_team65.user' doesn't exist in C:\Program Files\Ampps\www\gtonline\login.php:27
+Stack trace:
+#0 C:\Program Files\Ampps\www\gtonline\login.php(27): mysqli_query()
+#1 {main}
+  thrown in C:\Program Files\Ampps\www\gtonline\login.php on line 27
+[16-Nov-2025 14:04:58 America/Los_Angeles] PHP Warning:  Undefined variable $user_name in C:\Program Files\Ampps\www\gtonline\view_holidays.php on line 48
+[16-Nov-2025 14:04:58 America/Los_Angeles] PHP Warning:  Undefined array key "email" in C:\Program Files\Ampps\www\gtonline\view_holidays.php on line 132
+[16-Nov-2025 14:04:58 America/Los_Angeles] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'cs6400_fa25_team65.friendship' doesn't exist in C:\Program Files\Ampps\www\gtonline\view_holidays.php:136
+Stack trace:
+#0 C:\Program Files\Ampps\www\gtonline\view_holidays.php(136): mysqli_query()
+#1 {main}
+  thrown in C:\Program Files\Ampps\www\gtonline\view_holidays.php on line 136
+[16-Nov-2025 14:07:44 America/Los_Angeles] PHP Warning:  Undefined variable $user_name in C:\Program Files\Ampps\www\gtonline\view_holidays.php on line 48
+[16-Nov-2025 14:07:44 America/Los_Angeles] PHP Warning:  Undefined array key "email" in C:\Program Files\Ampps\www\gtonline\view_holidays.php on line 132
+[16-Nov-2025 14:07:44 America/Los_Angeles] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'cs6400_fa25_team65.friendship' doesn't exist in C:\Program Files\Ampps\www\gtonline\view_holidays.php:136
+Stack trace:
+#0 C:\Program Files\Ampps\www\gtonline\view_holidays.php(136): mysqli_query()
+#1 {main}
+  thrown in C:\Program Files\Ampps\www\gtonline\view_holidays.php on line 136
+[16-Nov-2025 14:08:15 America/Los_Angeles] PHP Warning:  Undefined variable $result in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 11
+[16-Nov-2025 14:08:15 America/Los_Angeles] PHP Warning:  Undefined variable $query in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 23
+[16-Nov-2025 14:08:15 America/Los_Angeles] PHP Warning:  Undefined variable $result in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 11
+[16-Nov-2025 14:08:15 America/Los_Angeles] PHP Warning:  Undefined variable $query in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 23
+[16-Nov-2025 14:08:15 America/Los_Angeles] PHP Warning:  Undefined variable $result in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 11
+[16-Nov-2025 14:08:15 America/Los_Angeles] PHP Warning:  Undefined variable $query in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 23
+[16-Nov-2025 14:08:15 America/Los_Angeles] PHP Warning:  Undefined variable $result in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 11
+[16-Nov-2025 14:08:15 America/Los_Angeles] PHP Warning:  Undefined variable $query in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 23
+[16-Nov-2025 14:12:24 America/Los_Angeles] PHP Warning:  Undefined variable $result in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 11
+[16-Nov-2025 14:12:24 America/Los_Angeles] PHP Warning:  Undefined variable $query in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 23
+[16-Nov-2025 14:12:24 America/Los_Angeles] PHP Warning:  Undefined variable $result in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 11
+[16-Nov-2025 14:12:24 America/Los_Angeles] PHP Warning:  Undefined variable $query in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 23
+[16-Nov-2025 14:12:24 America/Los_Angeles] PHP Warning:  Undefined variable $result in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 11
+[16-Nov-2025 14:12:24 America/Los_Angeles] PHP Warning:  Undefined variable $query in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 23
+[16-Nov-2025 14:12:24 America/Los_Angeles] PHP Warning:  Undefined variable $result in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 11
+[16-Nov-2025 14:12:24 America/Los_Angeles] PHP Warning:  Undefined variable $query in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 23
+[16-Nov-2025 14:18:17 America/Los_Angeles] PHP Warning:  Undefined variable $result in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 11
+[16-Nov-2025 14:18:17 America/Los_Angeles] PHP Warning:  Undefined variable $query in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 23
+[16-Nov-2025 14:18:17 America/Los_Angeles] PHP Warning:  Undefined variable $result in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 11
+[16-Nov-2025 14:18:17 America/Los_Angeles] PHP Warning:  Undefined variable $query in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 23
+[16-Nov-2025 14:18:17 America/Los_Angeles] PHP Warning:  Undefined variable $result in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 11
+[16-Nov-2025 14:18:17 America/Los_Angeles] PHP Warning:  Undefined variable $query in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 23
+[16-Nov-2025 14:18:17 America/Los_Angeles] PHP Warning:  Undefined variable $result in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 11
+[16-Nov-2025 14:18:17 America/Los_Angeles] PHP Warning:  Undefined variable $query in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 23
+[16-Nov-2025 14:19:13 America/Los_Angeles] PHP Warning:  Undefined variable $result in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 11
+[16-Nov-2025 14:19:13 America/Los_Angeles] PHP Warning:  Undefined variable $query in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 23
+[16-Nov-2025 14:19:13 America/Los_Angeles] PHP Warning:  Undefined variable $result in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 11
+[16-Nov-2025 14:19:13 America/Los_Angeles] PHP Warning:  Undefined variable $query in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 23
+[16-Nov-2025 14:19:13 America/Los_Angeles] PHP Warning:  Undefined variable $result in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 11
+[16-Nov-2025 14:19:13 America/Los_Angeles] PHP Warning:  Undefined variable $query in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 23
+[16-Nov-2025 14:19:13 America/Los_Angeles] PHP Warning:  Undefined variable $result in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 11
+[16-Nov-2025 14:19:13 America/Los_Angeles] PHP Warning:  Undefined variable $query in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 23
+[16-Nov-2025 14:23:43 America/Los_Angeles] PHP Warning:  Undefined variable $result in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 11
+[16-Nov-2025 14:23:43 America/Los_Angeles] PHP Warning:  Undefined variable $query in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 23
+[16-Nov-2025 14:23:43 America/Los_Angeles] PHP Warning:  Undefined variable $result in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 11
+[16-Nov-2025 14:23:43 America/Los_Angeles] PHP Warning:  Undefined variable $query in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 23
+[16-Nov-2025 14:23:43 America/Los_Angeles] PHP Warning:  Undefined variable $result in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 11
+[16-Nov-2025 14:23:43 America/Los_Angeles] PHP Warning:  Undefined variable $query in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 23
+[16-Nov-2025 14:23:43 America/Los_Angeles] PHP Warning:  Undefined variable $result in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 11
+[16-Nov-2025 14:23:43 America/Los_Angeles] PHP Warning:  Undefined variable $query in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 23
+[16-Nov-2025 14:30:24 America/Los_Angeles] PHP Warning:  Undefined variable $result in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 11
+[16-Nov-2025 14:30:24 America/Los_Angeles] PHP Warning:  Undefined variable $query in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 23
+[16-Nov-2025 14:30:24 America/Los_Angeles] PHP Warning:  Undefined variable $result in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 11
+[16-Nov-2025 14:30:24 America/Los_Angeles] PHP Warning:  Undefined variable $query in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 23
+[16-Nov-2025 14:30:24 America/Los_Angeles] PHP Warning:  Undefined variable $result in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 11
+[16-Nov-2025 14:30:24 America/Los_Angeles] PHP Warning:  Undefined variable $query in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 23
+[16-Nov-2025 14:30:24 America/Los_Angeles] PHP Warning:  Undefined variable $result in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 11
+[16-Nov-2025 14:30:24 America/Los_Angeles] PHP Warning:  Undefined variable $query in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 23
+[16-Nov-2025 14:32:15 America/Los_Angeles] PHP Warning:  Undefined variable $result in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 11
+[16-Nov-2025 14:32:15 America/Los_Angeles] PHP Warning:  Undefined variable $query in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 23
+[16-Nov-2025 14:32:15 America/Los_Angeles] PHP Warning:  Undefined variable $result in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 11
+[16-Nov-2025 14:32:15 America/Los_Angeles] PHP Warning:  Undefined variable $query in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 23
+[16-Nov-2025 14:32:15 America/Los_Angeles] PHP Warning:  Undefined variable $result in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 11
+[16-Nov-2025 14:32:15 America/Los_Angeles] PHP Warning:  Undefined variable $query in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 23
+[16-Nov-2025 14:32:15 America/Los_Angeles] PHP Warning:  Undefined variable $result in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 11
+[16-Nov-2025 14:32:15 America/Los_Angeles] PHP Warning:  Undefined variable $query in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 23
+[17-Nov-2025 16:35:11 America/Los_Angeles] PHP Warning:  Undefined variable $result in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 11
+[17-Nov-2025 16:35:11 America/Los_Angeles] PHP Warning:  Undefined variable $query in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 23
+[17-Nov-2025 16:35:11 America/Los_Angeles] PHP Warning:  Undefined variable $result in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 11
+[17-Nov-2025 16:35:11 America/Los_Angeles] PHP Warning:  Undefined variable $query in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 23
+[17-Nov-2025 16:35:11 America/Los_Angeles] PHP Warning:  Undefined variable $result in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 11
+[17-Nov-2025 16:35:11 America/Los_Angeles] PHP Warning:  Undefined variable $query in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 23
+[17-Nov-2025 16:35:11 America/Los_Angeles] PHP Warning:  Undefined variable $result in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 11
+[17-Nov-2025 16:35:11 America/Los_Angeles] PHP Warning:  Undefined variable $query in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 23
+[17-Nov-2025 16:40:41 America/Los_Angeles] PHP Warning:  Undefined variable $user_name in C:\Program Files\Ampps\www\gtonline\view_holidays.php on line 48
+[17-Nov-2025 16:40:41 America/Los_Angeles] PHP Warning:  Undefined array key "email" in C:\Program Files\Ampps\www\gtonline\view_holidays.php on line 132
+[17-Nov-2025 16:40:41 America/Los_Angeles] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'cs6400_fa25_team65.friendship' doesn't exist in C:\Program Files\Ampps\www\gtonline\view_holidays.php:136
+Stack trace:
+#0 C:\Program Files\Ampps\www\gtonline\view_holidays.php(136): mysqli_query()
+#1 {main}
+  thrown in C:\Program Files\Ampps\www\gtonline\view_holidays.php on line 136
+[17-Nov-2025 16:40:55 America/Los_Angeles] PHP Warning:  Undefined variable $user_name in C:\Program Files\Ampps\www\gtonline\view_holidays.php on line 48
+[17-Nov-2025 16:40:55 America/Los_Angeles] PHP Warning:  Undefined array key "email" in C:\Program Files\Ampps\www\gtonline\view_holidays.php on line 132
+[17-Nov-2025 16:40:55 America/Los_Angeles] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'cs6400_fa25_team65.friendship' doesn't exist in C:\Program Files\Ampps\www\gtonline\view_holidays.php:136
+Stack trace:
+#0 C:\Program Files\Ampps\www\gtonline\view_holidays.php(136): mysqli_query()
+#1 {main}
+  thrown in C:\Program Files\Ampps\www\gtonline\view_holidays.php on line 136
+[17-Nov-2025 16:46:37 America/Los_Angeles] PHP Warning:  Undefined variable $user_name in C:\Program Files\Ampps\www\gtonline\view_holidays.php on line 48
+[17-Nov-2025 16:46:37 America/Los_Angeles] PHP Warning:  Undefined array key "email" in C:\Program Files\Ampps\www\gtonline\view_holidays.php on line 132
+[17-Nov-2025 16:46:37 America/Los_Angeles] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'cs6400_fa25_team65.friendship' doesn't exist in C:\Program Files\Ampps\www\gtonline\view_holidays.php:136
+Stack trace:
+#0 C:\Program Files\Ampps\www\gtonline\view_holidays.php(136): mysqli_query()
+#1 {main}
+  thrown in C:\Program Files\Ampps\www\gtonline\view_holidays.php on line 136
+[17-Nov-2025 16:46:38 America/Los_Angeles] PHP Warning:  Undefined variable $user_name in C:\Program Files\Ampps\www\gtonline\view_holidays.php on line 48
+[17-Nov-2025 16:46:38 America/Los_Angeles] PHP Warning:  Undefined array key "email" in C:\Program Files\Ampps\www\gtonline\view_holidays.php on line 132
+[17-Nov-2025 16:46:38 America/Los_Angeles] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'cs6400_fa25_team65.friendship' doesn't exist in C:\Program Files\Ampps\www\gtonline\view_holidays.php:136
+Stack trace:
+#0 C:\Program Files\Ampps\www\gtonline\view_holidays.php(136): mysqli_query()
+#1 {main}
+  thrown in C:\Program Files\Ampps\www\gtonline\view_holidays.php on line 136
+[19-Nov-2025 15:34:22 America/Los_Angeles] PHP Warning:  Undefined variable $result in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 11
+[19-Nov-2025 15:34:22 America/Los_Angeles] PHP Warning:  Undefined variable $query in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 23
+[19-Nov-2025 15:34:22 America/Los_Angeles] PHP Warning:  Undefined variable $result in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 11
+[19-Nov-2025 15:34:22 America/Los_Angeles] PHP Warning:  Undefined variable $query in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 23
+[19-Nov-2025 15:34:22 America/Los_Angeles] PHP Warning:  Undefined variable $result in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 11
+[19-Nov-2025 15:34:22 America/Los_Angeles] PHP Warning:  Undefined variable $query in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 23
+[19-Nov-2025 15:34:22 America/Los_Angeles] PHP Warning:  Undefined variable $result in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 11
+[19-Nov-2025 15:34:22 America/Los_Angeles] PHP Warning:  Undefined variable $query in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 23
+[19-Nov-2025 15:34:35 America/Los_Angeles] PHP Warning:  Undefined variable $result in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 11
+[19-Nov-2025 15:34:35 America/Los_Angeles] PHP Warning:  Undefined variable $query in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 23
+[19-Nov-2025 15:34:35 America/Los_Angeles] PHP Warning:  Undefined variable $result in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 11
+[19-Nov-2025 15:34:35 America/Los_Angeles] PHP Warning:  Undefined variable $query in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 23
+[19-Nov-2025 15:34:35 America/Los_Angeles] PHP Warning:  Undefined variable $result in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 11
+[19-Nov-2025 15:34:35 America/Los_Angeles] PHP Warning:  Undefined variable $query in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 23
+[19-Nov-2025 15:34:35 America/Los_Angeles] PHP Warning:  Undefined variable $result in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 11
+[19-Nov-2025 15:34:35 America/Los_Angeles] PHP Warning:  Undefined variable $query in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 23
+[19-Nov-2025 15:34:39 America/Los_Angeles] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'cs6400_fa25_team65.user' doesn't exist in C:\Program Files\Ampps\www\gtonline\login.php:27
+Stack trace:
+#0 C:\Program Files\Ampps\www\gtonline\login.php(27): mysqli_query()
+#1 {main}
+  thrown in C:\Program Files\Ampps\www\gtonline\login.php on line 27
+[19-Nov-2025 15:34:43 America/Los_Angeles] PHP Warning:  Undefined variable $user_name in C:\Program Files\Ampps\www\gtonline\view_holidays.php on line 48
+[19-Nov-2025 15:34:43 America/Los_Angeles] PHP Warning:  Undefined array key "email" in C:\Program Files\Ampps\www\gtonline\view_holidays.php on line 132
+[19-Nov-2025 15:34:43 America/Los_Angeles] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'cs6400_fa25_team65.friendship' doesn't exist in C:\Program Files\Ampps\www\gtonline\view_holidays.php:136
+Stack trace:
+#0 C:\Program Files\Ampps\www\gtonline\view_holidays.php(136): mysqli_query()
+#1 {main}
+  thrown in C:\Program Files\Ampps\www\gtonline\view_holidays.php on line 136
+[19-Nov-2025 15:35:15 America/Los_Angeles] PHP Warning:  Undefined variable $user_name in C:\Program Files\Ampps\www\gtonline\view_holidays.php on line 48
+[19-Nov-2025 15:35:15 America/Los_Angeles] PHP Warning:  Undefined array key "email" in C:\Program Files\Ampps\www\gtonline\view_holidays.php on line 132
+[19-Nov-2025 15:35:15 America/Los_Angeles] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'cs6400_fa25_team65.friendship' doesn't exist in C:\Program Files\Ampps\www\gtonline\view_holidays.php:136
+Stack trace:
+#0 C:\Program Files\Ampps\www\gtonline\view_holidays.php(136): mysqli_query()
+#1 {main}
+  thrown in C:\Program Files\Ampps\www\gtonline\view_holidays.php on line 136
+[19-Nov-2025 15:37:39 America/Los_Angeles] PHP Warning:  Undefined variable $user_name in C:\Program Files\Ampps\www\gtonline\view_holidays.php on line 48
+[19-Nov-2025 15:37:39 America/Los_Angeles] PHP Warning:  Undefined array key "email" in C:\Program Files\Ampps\www\gtonline\view_holidays.php on line 132
+[19-Nov-2025 15:37:39 America/Los_Angeles] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'cs6400_fa25_team65.friendship' doesn't exist in C:\Program Files\Ampps\www\gtonline\view_holidays.php:136
+Stack trace:
+#0 C:\Program Files\Ampps\www\gtonline\view_holidays.php(136): mysqli_query()
+#1 {main}
+  thrown in C:\Program Files\Ampps\www\gtonline\view_holidays.php on line 136
+[19-Nov-2025 15:37:40 America/Los_Angeles] PHP Warning:  Undefined variable $result in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 11
+[19-Nov-2025 15:37:40 America/Los_Angeles] PHP Warning:  Undefined variable $query in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 23
+[19-Nov-2025 15:37:40 America/Los_Angeles] PHP Warning:  Undefined variable $result in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 11
+[19-Nov-2025 15:37:40 America/Los_Angeles] PHP Warning:  Undefined variable $query in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 23
+[19-Nov-2025 15:37:40 America/Los_Angeles] PHP Warning:  Undefined variable $result in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 11
+[19-Nov-2025 15:37:40 America/Los_Angeles] PHP Warning:  Undefined variable $query in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 23
+[19-Nov-2025 15:37:40 America/Los_Angeles] PHP Warning:  Undefined variable $result in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 11
+[19-Nov-2025 15:37:40 America/Los_Angeles] PHP Warning:  Undefined variable $query in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 23
+[19-Nov-2025 15:41:32 America/Los_Angeles] PHP Warning:  Undefined variable $result in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 11
+[19-Nov-2025 15:41:32 America/Los_Angeles] PHP Warning:  Undefined variable $query in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 23
+[19-Nov-2025 15:41:32 America/Los_Angeles] PHP Warning:  Undefined variable $result in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 11
+[19-Nov-2025 15:41:32 America/Los_Angeles] PHP Warning:  Undefined variable $query in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 23
+[19-Nov-2025 15:41:32 America/Los_Angeles] PHP Warning:  Undefined variable $result in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 11
+[19-Nov-2025 15:41:32 America/Los_Angeles] PHP Warning:  Undefined variable $query in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 23
+[19-Nov-2025 15:41:32 America/Los_Angeles] PHP Warning:  Undefined variable $result in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 11
+[19-Nov-2025 15:41:32 America/Los_Angeles] PHP Warning:  Undefined variable $query in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 23
+[19-Nov-2025 15:41:39 America/Los_Angeles] PHP Warning:  Undefined variable $user_name in C:\Program Files\Ampps\www\gtonline\view_holidays.php on line 48
+[19-Nov-2025 15:41:39 America/Los_Angeles] PHP Warning:  Undefined array key "email" in C:\Program Files\Ampps\www\gtonline\view_holidays.php on line 132
+[19-Nov-2025 15:41:39 America/Los_Angeles] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'cs6400_fa25_team65.friendship' doesn't exist in C:\Program Files\Ampps\www\gtonline\view_holidays.php:136
+Stack trace:
+#0 C:\Program Files\Ampps\www\gtonline\view_holidays.php(136): mysqli_query()
+#1 {main}
+  thrown in C:\Program Files\Ampps\www\gtonline\view_holidays.php on line 136
+[19-Nov-2025 15:55:12 America/Los_Angeles] PHP Warning:  Undefined variable $result in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 11
+[19-Nov-2025 15:55:12 America/Los_Angeles] PHP Warning:  Undefined variable $query in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 23
+[19-Nov-2025 15:55:12 America/Los_Angeles] PHP Warning:  Undefined variable $result in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 11
+[19-Nov-2025 15:55:12 America/Los_Angeles] PHP Warning:  Undefined variable $query in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 23
+[19-Nov-2025 15:55:12 America/Los_Angeles] PHP Warning:  Undefined variable $result in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 11
+[19-Nov-2025 15:55:12 America/Los_Angeles] PHP Warning:  Undefined variable $query in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 23
+[19-Nov-2025 15:55:12 America/Los_Angeles] PHP Warning:  Undefined variable $result in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 11
+[19-Nov-2025 15:55:12 America/Los_Angeles] PHP Warning:  Undefined variable $query in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 23
+[19-Nov-2025 15:57:49 America/Los_Angeles] PHP Warning:  Undefined variable $user_name in C:\Program Files\Ampps\www\gtonline\view_holidays.php on line 48
+[19-Nov-2025 15:57:49 America/Los_Angeles] PHP Warning:  Undefined array key "email" in C:\Program Files\Ampps\www\gtonline\view_holidays.php on line 132
+[19-Nov-2025 15:57:49 America/Los_Angeles] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'cs6400_fa25_team65.friendship' doesn't exist in C:\Program Files\Ampps\www\gtonline\view_holidays.php:136
+Stack trace:
+#0 C:\Program Files\Ampps\www\gtonline\view_holidays.php(136): mysqli_query()
+#1 {main}
+  thrown in C:\Program Files\Ampps\www\gtonline\view_holidays.php on line 136
+[19-Nov-2025 15:57:57 America/Los_Angeles] PHP Warning:  Undefined variable $result in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 11
+[19-Nov-2025 15:57:57 America/Los_Angeles] PHP Warning:  Undefined variable $query in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 23
+[19-Nov-2025 15:57:57 America/Los_Angeles] PHP Warning:  Undefined variable $result in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 11
+[19-Nov-2025 15:57:57 America/Los_Angeles] PHP Warning:  Undefined variable $query in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 23
+[19-Nov-2025 15:57:57 America/Los_Angeles] PHP Warning:  Undefined variable $result in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 11
+[19-Nov-2025 15:57:57 America/Los_Angeles] PHP Warning:  Undefined variable $query in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 23
+[19-Nov-2025 15:57:57 America/Los_Angeles] PHP Warning:  Undefined variable $result in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 11
+[19-Nov-2025 15:57:57 America/Los_Angeles] PHP Warning:  Undefined variable $query in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 23
+[19-Nov-2025 15:58:00 America/Los_Angeles] PHP Warning:  Undefined variable $user_name in C:\Program Files\Ampps\www\gtonline\view_holidays.php on line 48
+[19-Nov-2025 15:58:00 America/Los_Angeles] PHP Warning:  Undefined array key "email" in C:\Program Files\Ampps\www\gtonline\view_holidays.php on line 132
+[19-Nov-2025 15:58:00 America/Los_Angeles] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'cs6400_fa25_team65.friendship' doesn't exist in C:\Program Files\Ampps\www\gtonline\view_holidays.php:136
+Stack trace:
+#0 C:\Program Files\Ampps\www\gtonline\view_holidays.php(136): mysqli_query()
+#1 {main}
+  thrown in C:\Program Files\Ampps\www\gtonline\view_holidays.php on line 136
+[19-Nov-2025 15:58:03 America/Los_Angeles] PHP Warning:  Undefined variable $result in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 11
+[19-Nov-2025 15:58:03 America/Los_Angeles] PHP Warning:  Undefined variable $query in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 23
+[19-Nov-2025 15:58:03 America/Los_Angeles] PHP Warning:  Undefined variable $result in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 11
+[19-Nov-2025 15:58:03 America/Los_Angeles] PHP Warning:  Undefined variable $query in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 23
+[19-Nov-2025 15:58:03 America/Los_Angeles] PHP Warning:  Undefined variable $result in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 11
+[19-Nov-2025 15:58:03 America/Los_Angeles] PHP Warning:  Undefined variable $query in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 23
+[19-Nov-2025 15:58:03 America/Los_Angeles] PHP Warning:  Undefined variable $result in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 11
+[19-Nov-2025 15:58:03 America/Los_Angeles] PHP Warning:  Undefined variable $query in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 23
+[19-Nov-2025 16:05:48 America/Los_Angeles] PHP Warning:  Undefined variable $result in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 11
+[19-Nov-2025 16:05:48 America/Los_Angeles] PHP Warning:  Undefined variable $query in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 23
+[19-Nov-2025 16:05:48 America/Los_Angeles] PHP Warning:  Undefined variable $result in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 11
+[19-Nov-2025 16:05:48 America/Los_Angeles] PHP Warning:  Undefined variable $query in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 23
+[19-Nov-2025 16:05:48 America/Los_Angeles] PHP Warning:  Undefined variable $result in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 11
+[19-Nov-2025 16:05:48 America/Los_Angeles] PHP Warning:  Undefined variable $query in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 23
+[19-Nov-2025 16:05:48 America/Los_Angeles] PHP Warning:  Undefined variable $result in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 11
+[19-Nov-2025 16:05:48 America/Los_Angeles] PHP Warning:  Undefined variable $query in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 23
+[19-Nov-2025 16:07:54 America/Los_Angeles] PHP Warning:  Undefined variable $result in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 11
+[19-Nov-2025 16:07:54 America/Los_Angeles] PHP Warning:  Undefined variable $query in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 23
+[19-Nov-2025 16:07:54 America/Los_Angeles] PHP Warning:  Undefined variable $result in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 11
+[19-Nov-2025 16:07:54 America/Los_Angeles] PHP Warning:  Undefined variable $query in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 23
+[19-Nov-2025 16:07:54 America/Los_Angeles] PHP Warning:  Undefined variable $result in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 11
+[19-Nov-2025 16:07:54 America/Los_Angeles] PHP Warning:  Undefined variable $query in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 23
+[19-Nov-2025 16:07:54 America/Los_Angeles] PHP Warning:  Undefined variable $result in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 11
+[19-Nov-2025 16:07:54 America/Los_Angeles] PHP Warning:  Undefined variable $query in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 23
+[19-Nov-2025 16:07:56 America/Los_Angeles] PHP Warning:  Undefined variable $result in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 11
+[19-Nov-2025 16:07:56 America/Los_Angeles] PHP Warning:  Undefined variable $query in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 23
+[19-Nov-2025 16:07:56 America/Los_Angeles] PHP Warning:  Undefined variable $result in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 11
+[19-Nov-2025 16:07:56 America/Los_Angeles] PHP Warning:  Undefined variable $query in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 23
+[19-Nov-2025 16:07:56 America/Los_Angeles] PHP Warning:  Undefined variable $result in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 11
+[19-Nov-2025 16:07:56 America/Los_Angeles] PHP Warning:  Undefined variable $query in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 23
+[19-Nov-2025 16:07:56 America/Los_Angeles] PHP Warning:  Undefined variable $result in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 11
+[19-Nov-2025 16:07:56 America/Los_Angeles] PHP Warning:  Undefined variable $query in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 23
+[19-Nov-2025 16:08:01 America/Los_Angeles] PHP Warning:  Undefined variable $result in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 11
+[19-Nov-2025 16:08:01 America/Los_Angeles] PHP Warning:  Undefined variable $query in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 23
+[19-Nov-2025 16:08:01 America/Los_Angeles] PHP Warning:  Undefined variable $result in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 11
+[19-Nov-2025 16:08:01 America/Los_Angeles] PHP Warning:  Undefined variable $query in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 23
+[19-Nov-2025 16:08:01 America/Los_Angeles] PHP Warning:  Undefined variable $result in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 11
+[19-Nov-2025 16:08:01 America/Los_Angeles] PHP Warning:  Undefined variable $query in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 23
+[19-Nov-2025 16:08:01 America/Los_Angeles] PHP Warning:  Undefined variable $result in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 11
+[19-Nov-2025 16:08:01 America/Los_Angeles] PHP Warning:  Undefined variable $query in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 23
+[19-Nov-2025 16:08:05 America/Los_Angeles] PHP Warning:  Undefined variable $result in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 11
+[19-Nov-2025 16:08:05 America/Los_Angeles] PHP Warning:  Undefined variable $query in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 23
+[19-Nov-2025 16:08:05 America/Los_Angeles] PHP Warning:  Undefined variable $result in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 11
+[19-Nov-2025 16:08:05 America/Los_Angeles] PHP Warning:  Undefined variable $query in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 23
+[19-Nov-2025 16:08:05 America/Los_Angeles] PHP Warning:  Undefined variable $result in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 11
+[19-Nov-2025 16:08:05 America/Los_Angeles] PHP Warning:  Undefined variable $query in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 23
+[19-Nov-2025 16:08:05 America/Los_Angeles] PHP Warning:  Undefined variable $result in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 11
+[19-Nov-2025 16:08:05 America/Los_Angeles] PHP Warning:  Undefined variable $query in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 23
+[19-Nov-2025 16:08:09 America/Los_Angeles] PHP Warning:  Undefined variable $result in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 11
+[19-Nov-2025 16:08:09 America/Los_Angeles] PHP Warning:  Undefined variable $query in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 23
+[19-Nov-2025 16:08:09 America/Los_Angeles] PHP Warning:  Undefined variable $result in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 11
+[19-Nov-2025 16:08:09 America/Los_Angeles] PHP Warning:  Undefined variable $query in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 23
+[19-Nov-2025 16:08:09 America/Los_Angeles] PHP Warning:  Undefined variable $result in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 11
+[19-Nov-2025 16:08:09 America/Los_Angeles] PHP Warning:  Undefined variable $query in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 23
+[19-Nov-2025 16:08:09 America/Los_Angeles] PHP Warning:  Undefined variable $result in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 11
+[19-Nov-2025 16:08:09 America/Los_Angeles] PHP Warning:  Undefined variable $query in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 23
+[19-Nov-2025 16:08:11 America/Los_Angeles] PHP Warning:  Undefined variable $result in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 11
+[19-Nov-2025 16:08:11 America/Los_Angeles] PHP Warning:  Undefined variable $query in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 23
+[19-Nov-2025 16:08:11 America/Los_Angeles] PHP Warning:  Undefined variable $result in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 11
+[19-Nov-2025 16:08:11 America/Los_Angeles] PHP Warning:  Undefined variable $query in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 23
+[19-Nov-2025 16:08:11 America/Los_Angeles] PHP Warning:  Undefined variable $result in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 11
+[19-Nov-2025 16:08:11 America/Los_Angeles] PHP Warning:  Undefined variable $query in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 23
+[19-Nov-2025 16:08:11 America/Los_Angeles] PHP Warning:  Undefined variable $result in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 11
+[19-Nov-2025 16:08:11 America/Los_Angeles] PHP Warning:  Undefined variable $query in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 23
+[19-Nov-2025 16:08:13 America/Los_Angeles] PHP Warning:  Undefined variable $result in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 11
+[19-Nov-2025 16:08:13 America/Los_Angeles] PHP Warning:  Undefined variable $query in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 23
+[19-Nov-2025 16:08:13 America/Los_Angeles] PHP Warning:  Undefined variable $result in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 11
+[19-Nov-2025 16:08:13 America/Los_Angeles] PHP Warning:  Undefined variable $query in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 23
+[19-Nov-2025 16:08:13 America/Los_Angeles] PHP Warning:  Undefined variable $result in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 11
+[19-Nov-2025 16:08:13 America/Los_Angeles] PHP Warning:  Undefined variable $query in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 23
+[19-Nov-2025 16:08:13 America/Los_Angeles] PHP Warning:  Undefined variable $result in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 11
+[19-Nov-2025 16:08:13 America/Los_Angeles] PHP Warning:  Undefined variable $query in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 23
+[19-Nov-2025 16:08:14 America/Los_Angeles] PHP Warning:  Undefined variable $user_name in C:\Program Files\Ampps\www\gtonline\view_holidays.php on line 48
+[19-Nov-2025 16:08:14 America/Los_Angeles] PHP Warning:  Undefined array key "email" in C:\Program Files\Ampps\www\gtonline\view_holidays.php on line 137
+[19-Nov-2025 16:08:14 America/Los_Angeles] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'cs6400_fa25_team65.friendship' doesn't exist in C:\Program Files\Ampps\www\gtonline\view_holidays.php:141
+Stack trace:
+#0 C:\Program Files\Ampps\www\gtonline\view_holidays.php(141): mysqli_query()
+#1 {main}
+  thrown in C:\Program Files\Ampps\www\gtonline\view_holidays.php on line 141
+[19-Nov-2025 16:08:15 America/Los_Angeles] PHP Warning:  Undefined variable $result in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 11
+[19-Nov-2025 16:08:15 America/Los_Angeles] PHP Warning:  Undefined variable $query in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 23
+[19-Nov-2025 16:08:15 America/Los_Angeles] PHP Warning:  Undefined variable $result in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 11
+[19-Nov-2025 16:08:15 America/Los_Angeles] PHP Warning:  Undefined variable $query in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 23
+[19-Nov-2025 16:08:15 America/Los_Angeles] PHP Warning:  Undefined variable $result in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 11
+[19-Nov-2025 16:08:15 America/Los_Angeles] PHP Warning:  Undefined variable $query in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 23
+[19-Nov-2025 16:08:15 America/Los_Angeles] PHP Warning:  Undefined variable $result in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 11
+[19-Nov-2025 16:08:15 America/Los_Angeles] PHP Warning:  Undefined variable $query in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 23
+[19-Nov-2025 16:08:22 America/Los_Angeles] PHP Warning:  Undefined variable $result in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 11
+[19-Nov-2025 16:08:22 America/Los_Angeles] PHP Warning:  Undefined variable $query in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 23
+[19-Nov-2025 16:08:22 America/Los_Angeles] PHP Warning:  Undefined variable $result in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 11
+[19-Nov-2025 16:08:22 America/Los_Angeles] PHP Warning:  Undefined variable $query in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 23
+[19-Nov-2025 16:08:22 America/Los_Angeles] PHP Warning:  Undefined variable $result in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 11
+[19-Nov-2025 16:08:22 America/Los_Angeles] PHP Warning:  Undefined variable $query in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 23
+[19-Nov-2025 16:08:22 America/Los_Angeles] PHP Warning:  Undefined variable $result in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 11
+[19-Nov-2025 16:08:22 America/Los_Angeles] PHP Warning:  Undefined variable $query in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 23
+[19-Nov-2025 16:08:24 America/Los_Angeles] PHP Warning:  Undefined variable $user_name in C:\Program Files\Ampps\www\gtonline\view_holidays.php on line 48
+[19-Nov-2025 16:08:24 America/Los_Angeles] PHP Warning:  Undefined array key "email" in C:\Program Files\Ampps\www\gtonline\view_holidays.php on line 137
+[19-Nov-2025 16:08:24 America/Los_Angeles] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'cs6400_fa25_team65.friendship' doesn't exist in C:\Program Files\Ampps\www\gtonline\view_holidays.php:141
+Stack trace:
+#0 C:\Program Files\Ampps\www\gtonline\view_holidays.php(141): mysqli_query()
+#1 {main}
+  thrown in C:\Program Files\Ampps\www\gtonline\view_holidays.php on line 141
+[19-Nov-2025 16:08:28 America/Los_Angeles] PHP Warning:  Undefined variable $user_name in C:\Program Files\Ampps\www\gtonline\view_holidays.php on line 48
+[19-Nov-2025 16:08:28 America/Los_Angeles] PHP Warning:  Undefined array key "email" in C:\Program Files\Ampps\www\gtonline\view_holidays.php on line 137
+[19-Nov-2025 16:08:28 America/Los_Angeles] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'cs6400_fa25_team65.friendship' doesn't exist in C:\Program Files\Ampps\www\gtonline\view_holidays.php:141
+Stack trace:
+#0 C:\Program Files\Ampps\www\gtonline\view_holidays.php(141): mysqli_query()
+#1 {main}
+  thrown in C:\Program Files\Ampps\www\gtonline\view_holidays.php on line 141
+[19-Nov-2025 16:08:31 America/Los_Angeles] PHP Warning:  Undefined variable $result in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 11
+[19-Nov-2025 16:08:31 America/Los_Angeles] PHP Warning:  Undefined variable $query in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 23
+[19-Nov-2025 16:08:31 America/Los_Angeles] PHP Warning:  Undefined variable $result in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 11
+[19-Nov-2025 16:08:31 America/Los_Angeles] PHP Warning:  Undefined variable $query in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 23
+[19-Nov-2025 16:08:31 America/Los_Angeles] PHP Warning:  Undefined variable $result in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 11
+[19-Nov-2025 16:08:31 America/Los_Angeles] PHP Warning:  Undefined variable $query in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 23
+[19-Nov-2025 16:08:31 America/Los_Angeles] PHP Warning:  Undefined variable $result in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 11
+[19-Nov-2025 16:08:31 America/Los_Angeles] PHP Warning:  Undefined variable $query in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 23
+[19-Nov-2025 16:09:10 America/Los_Angeles] PHP Warning:  Undefined variable $result in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 11
+[19-Nov-2025 16:09:10 America/Los_Angeles] PHP Warning:  Undefined variable $query in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 23
+[19-Nov-2025 16:09:10 America/Los_Angeles] PHP Warning:  Undefined variable $result in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 11
+[19-Nov-2025 16:09:10 America/Los_Angeles] PHP Warning:  Undefined variable $query in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 23
+[19-Nov-2025 16:09:10 America/Los_Angeles] PHP Warning:  Undefined variable $result in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 11
+[19-Nov-2025 16:09:10 America/Los_Angeles] PHP Warning:  Undefined variable $query in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 23
+[19-Nov-2025 16:09:10 America/Los_Angeles] PHP Warning:  Undefined variable $result in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 11
+[19-Nov-2025 16:09:10 America/Los_Angeles] PHP Warning:  Undefined variable $query in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 23
+[19-Nov-2025 16:09:12 America/Los_Angeles] PHP Warning:  Undefined variable $user_name in C:\Program Files\Ampps\www\gtonline\view_holidays.php on line 48
+[19-Nov-2025 16:09:12 America/Los_Angeles] PHP Warning:  Undefined array key "email" in C:\Program Files\Ampps\www\gtonline\view_holidays.php on line 137
+[19-Nov-2025 16:09:12 America/Los_Angeles] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'cs6400_fa25_team65.friendship' doesn't exist in C:\Program Files\Ampps\www\gtonline\view_holidays.php:141
+Stack trace:
+#0 C:\Program Files\Ampps\www\gtonline\view_holidays.php(141): mysqli_query()
+#1 {main}
+  thrown in C:\Program Files\Ampps\www\gtonline\view_holidays.php on line 141
+[19-Nov-2025 16:09:20 America/Los_Angeles] PHP Warning:  Undefined variable $result in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 11
+[19-Nov-2025 16:09:20 America/Los_Angeles] PHP Warning:  Undefined variable $query in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 23
+[19-Nov-2025 16:09:20 America/Los_Angeles] PHP Warning:  Undefined variable $result in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 11
+[19-Nov-2025 16:09:20 America/Los_Angeles] PHP Warning:  Undefined variable $query in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 23
+[19-Nov-2025 16:09:20 America/Los_Angeles] PHP Warning:  Undefined variable $result in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 11
+[19-Nov-2025 16:09:20 America/Los_Angeles] PHP Warning:  Undefined variable $query in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 23
+[19-Nov-2025 16:09:20 America/Los_Angeles] PHP Warning:  Undefined variable $result in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 11
+[19-Nov-2025 16:09:20 America/Los_Angeles] PHP Warning:  Undefined variable $query in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 23
+[19-Nov-2025 16:09:28 America/Los_Angeles] PHP Warning:  Undefined variable $user_name in C:\Program Files\Ampps\www\gtonline\view_holidays.php on line 48
+[19-Nov-2025 16:09:28 America/Los_Angeles] PHP Warning:  Undefined array key "email" in C:\Program Files\Ampps\www\gtonline\view_holidays.php on line 137
+[19-Nov-2025 16:09:28 America/Los_Angeles] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'cs6400_fa25_team65.friendship' doesn't exist in C:\Program Files\Ampps\www\gtonline\view_holidays.php:141
+Stack trace:
+#0 C:\Program Files\Ampps\www\gtonline\view_holidays.php(141): mysqli_query()
+#1 {main}
+  thrown in C:\Program Files\Ampps\www\gtonline\view_holidays.php on line 141
+[19-Nov-2025 16:09:43 America/Los_Angeles] PHP Warning:  Undefined variable $result in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 11
+[19-Nov-2025 16:09:43 America/Los_Angeles] PHP Warning:  Undefined variable $query in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 23
+[19-Nov-2025 16:09:43 America/Los_Angeles] PHP Warning:  Undefined variable $result in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 11
+[19-Nov-2025 16:09:43 America/Los_Angeles] PHP Warning:  Undefined variable $query in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 23
+[19-Nov-2025 16:09:43 America/Los_Angeles] PHP Warning:  Undefined variable $result in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 11
+[19-Nov-2025 16:09:43 America/Los_Angeles] PHP Warning:  Undefined variable $query in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 23
+[19-Nov-2025 16:09:43 America/Los_Angeles] PHP Warning:  Undefined variable $result in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 11
+[19-Nov-2025 16:09:43 America/Los_Angeles] PHP Warning:  Undefined variable $query in C:\Program Files\Ampps\www\gtonline\lib\show_queries.php on line 23
+[19-Nov-2025 16:09:46 America/Los_Angeles] PHP Warning:  Undefined variable $user_name in C:\Program Files\Ampps\www\gtonline\view_holidays.php on line 48
+[19-Nov-2025 16:09:46 America/Los_Angeles] PHP Warning:  Undefined array key "email" in C:\Program Files\Ampps\www\gtonline\view_holidays.php on line 137
+[19-Nov-2025 16:09:46 America/Los_Angeles] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'cs6400_fa25_team65.friendship' doesn't exist in C:\Program Files\Ampps\www\gtonline\view_holidays.php:141
+Stack trace:
+#0 C:\Program Files\Ampps\www\gtonline\view_holidays.php(141): mysqli_query()
+#1 {main}
+  thrown in C:\Program Files\Ampps\www\gtonline\view_holidays.php on line 141
